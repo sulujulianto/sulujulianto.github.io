@@ -9,12 +9,17 @@
     "description": "Completed a 363-hour project-based program combining online and in-person instruction, competency assessment, and workplace-based On-the-Job Training.",
     "highlights": [
       "Built full-stack applications with Node.js, React, REST APIs, MySQL, and PostgreSQL.",
-      "Applied Git workflows, testing, bug fixing, and deployment in project-based assignments."
+      "Applied Git workflows, testing, bug fixing, and deployment in project-based assignments.",
+      "During the OJT phase, built the team admin dashboard frontend (dashboard, company profile, contact messages, partners, training, services, testimonials pages, and an Axios API layer) via pull requests."
     ],
     "links": [
       {
         "label": "BBPVP training repository",
         "url": "https://github.com/sulujulianto/webdev-training-bbpvp-bekasi-2025"
+      },
+      {
+        "label": "OJT admin frontend repository",
+        "url": "https://github.com/frontend-teams/pt-mpn-project-pbl-admin"
       }
     ]
   },

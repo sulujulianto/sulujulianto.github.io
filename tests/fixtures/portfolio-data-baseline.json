@@ -9,7 +9,7 @@
     "projects": {
       "id": {
         "file": "assets/data/projects/projects-id.json",
-        "sha256": "c096eeca7fa5b4317ac4faf895e2f686f284948641b5b52f28910fa6438d3d14",
+        "sha256": "7ec82da3fed2a2a97b95a3902c7190f24175e6df03136eb93986ebe5b56439ff",
         "counts": {
           "total": 6,
           "displayable": 6,
@@ -144,20 +144,86 @@
       },
       "en": {
         "file": "assets/data/projects/projects-en.json",
-        "sha256": "68cffd3defdbc7dd073a11fd1d801b279a3504842b7ebfb47bb9d51defa0c088",
+        "sha256": "6985bd2a7424dfd8b16b6284cbdf0b80ada9b51298c85192fe923a3436b1b37f",
         "counts": {
-          "total": 2,
-          "displayable": 1,
-          "placeholder": 1,
-          "featured": 1
+          "total": 7,
+          "displayable": 7,
+          "placeholder": 0,
+          "featured": 4
         },
         "effectiveFeatured": [
           {
+            "title": "LokerLens AI",
+            "date": "2026-08-11"
+          },
+          {
+            "title": "Sistem Informasi Wilayah Indonesia",
+            "date": "2025-12-04"
+          },
+          {
             "title": "Atlas Country API",
             "date": "2025-11-26"
+          },
+          {
+            "title": "Japan Travel",
+            "date": "2025-11-20"
           }
         ],
         "records": [
+          {
+            "title": "Jejak Petualang",
+            "category": "fullstack-web",
+            "dateAdded": "2025-08-20",
+            "isFeatured": false,
+            "imageUrl": "../assets/img/projects/id/jejakpetualang.webp",
+            "githubUrl": "https://github.com/sulujulianto/jejakpetualang",
+            "liveUrl": "",
+            "techStack": [
+              "PHP Native",
+              "MySQL",
+              "JavaScript",
+              "HTML5",
+              "CSS3"
+            ]
+          },
+          {
+            "title": "Nusantara Trans",
+            "category": "fullstack-web",
+            "dateAdded": "2025-11-19",
+            "isFeatured": false,
+            "imageUrl": "../assets/img/projects/id/nusantaratrans.webp",
+            "githubUrl": "https://github.com/sulujulianto/nusantaratrans",
+            "liveUrl": "",
+            "techStack": [
+              "PHP 8",
+              "PDO",
+              "MySQL",
+              "Bootstrap 5",
+              "JavaScript",
+              "CSS3"
+            ]
+          },
+          {
+            "title": "Japan Travel",
+            "category": "fullstack-web",
+            "dateAdded": "2025-11-20",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/id/japanese-travel.webp",
+            "githubUrl": "https://github.com/sulujulianto/japanesetravel",
+            "liveUrl": "",
+            "techStack": [
+              "PHP 8.3",
+              "Laravel 12",
+              "Inertia.js",
+              "Vue 3",
+              "TypeScript",
+              "Tailwind CSS",
+              "MySQL",
+              "Midtrans",
+              "PayPal",
+              "Docker"
+            ]
+          },
           {
             "title": "Atlas Country API",
             "category": "backend-api",
@@ -176,98 +242,371 @@
             ]
           },
           {
-            "title": "",
-            "category": "",
-            "dateAdded": "",
-            "isFeatured": false,
-            "imageUrl": "",
-            "githubUrl": "",
+            "title": "Sistem Informasi Wilayah Indonesia",
+            "category": "backend-api",
+            "dateAdded": "2025-12-04",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/id/sistem-wilayah-indonesia.webp",
+            "githubUrl": "https://github.com/sulujulianto/sistem-wilayah-indonesia",
             "liveUrl": "",
-            "techStack": []
+            "techStack": [
+              "Python 3.12",
+              "FastAPI",
+              "Docker",
+              "GitHub Actions",
+              "Pytest",
+              "Shell Script"
+            ]
+          },
+          {
+            "title": "Pixel Heist Co-op",
+            "category": "game-interactive",
+            "dateAdded": "2025-12-13",
+            "isFeatured": false,
+            "imageUrl": "../assets/img/projects/id/pixel-heist.webp",
+            "githubUrl": "https://github.com/sulujulianto/pixel-heist-coop",
+            "liveUrl": "",
+            "techStack": [
+              "Next.js",
+              "TypeScript",
+              "Tailwind CSS",
+              "Firebase App Hosting",
+              "Project IDX",
+              "Google Gemini",
+              "Firestore"
+            ]
+          },
+          {
+            "title": "LokerLens AI",
+            "category": "fullstack-web",
+            "dateAdded": "2026-08-11",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/id/loker-lens-ai.webp",
+            "githubUrl": "https://github.com/sulujulianto/lokerlens-ai",
+            "liveUrl": "",
+            "techStack": [
+              "TypeScript",
+              "React 19",
+              "Vite",
+              "Node.js",
+              "Express",
+              "Tailwind CSS 4",
+              "Zod",
+              "Gemini API",
+              "OpenAI Responses API"
+            ]
           }
         ]
       },
       "ja": {
         "file": "assets/data/projects/projects-ja.json",
-        "sha256": "f238817460b8661cb8d60afe8bca04fa345ab79dab634fb75f41840d5ef97489",
+        "sha256": "f105b3071ceb8c0306c6977c569f605a904f4124f00fe48d14717cfd553acc8e",
         "counts": {
-          "total": 3,
-          "displayable": 0,
-          "placeholder": 3,
-          "featured": 0
+          "total": 7,
+          "displayable": 7,
+          "placeholder": 0,
+          "featured": 4
         },
         "effectiveFeatured": [
           {
-            "title": "",
-            "date": ""
+            "title": "LokerLens AI",
+            "date": "2026-08-11"
           },
           {
-            "title": "",
-            "date": ""
+            "title": "Sistem Informasi Wilayah Indonesia",
+            "date": "2025-12-04"
           },
           {
-            "title": "",
-            "date": ""
+            "title": "Atlas Country API",
+            "date": "2025-11-26"
+          },
+          {
+            "title": "Japan Travel",
+            "date": "2025-11-20"
           }
         ],
         "records": [
           {
-            "title": "",
-            "category": "",
-            "dateAdded": "",
+            "title": "Jejak Petualang",
+            "category": "fullstack-web",
+            "dateAdded": "2025-08-20",
             "isFeatured": false,
-            "imageUrl": "",
-            "githubUrl": "",
+            "imageUrl": "../assets/img/projects/id/jejakpetualang.webp",
+            "githubUrl": "https://github.com/sulujulianto/jejakpetualang",
             "liveUrl": "",
-            "techStack": []
+            "techStack": [
+              "PHP Native",
+              "MySQL",
+              "JavaScript",
+              "HTML5",
+              "CSS3"
+            ]
           },
           {
-            "title": "",
-            "category": "",
-            "dateAdded": "",
+            "title": "Nusantara Trans",
+            "category": "fullstack-web",
+            "dateAdded": "2025-11-19",
             "isFeatured": false,
-            "imageUrl": "",
-            "githubUrl": "",
+            "imageUrl": "../assets/img/projects/id/nusantaratrans.webp",
+            "githubUrl": "https://github.com/sulujulianto/nusantaratrans",
             "liveUrl": "",
-            "techStack": []
+            "techStack": [
+              "PHP 8",
+              "PDO",
+              "MySQL",
+              "Bootstrap 5",
+              "JavaScript",
+              "CSS3"
+            ]
           },
           {
-            "title": "",
-            "category": "",
-            "dateAdded": "",
-            "isFeatured": false,
-            "imageUrl": "",
-            "githubUrl": "",
+            "title": "Japan Travel",
+            "category": "fullstack-web",
+            "dateAdded": "2025-11-20",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/id/japanese-travel.webp",
+            "githubUrl": "https://github.com/sulujulianto/japanesetravel",
             "liveUrl": "",
-            "techStack": []
+            "techStack": [
+              "PHP 8.3",
+              "Laravel 12",
+              "Inertia.js",
+              "Vue 3",
+              "TypeScript",
+              "Tailwind CSS",
+              "MySQL",
+              "Midtrans",
+              "PayPal",
+              "Docker"
+            ]
+          },
+          {
+            "title": "Atlas Country API",
+            "category": "backend-api",
+            "dateAdded": "2025-11-26",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/en/atlas-country-api.webp",
+            "githubUrl": "https://github.com/sulujulianto/atlas-country-api",
+            "liveUrl": "",
+            "techStack": [
+              "Python 3.12",
+              "FastAPI",
+              "Pydantic",
+              "Docker",
+              "GitHub Actions",
+              "Pytest"
+            ]
+          },
+          {
+            "title": "Sistem Informasi Wilayah Indonesia",
+            "category": "backend-api",
+            "dateAdded": "2025-12-04",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/id/sistem-wilayah-indonesia.webp",
+            "githubUrl": "https://github.com/sulujulianto/sistem-wilayah-indonesia",
+            "liveUrl": "",
+            "techStack": [
+              "Python 3.12",
+              "FastAPI",
+              "Docker",
+              "GitHub Actions",
+              "Pytest",
+              "Shell Script"
+            ]
+          },
+          {
+            "title": "Pixel Heist Co-op",
+            "category": "game-interactive",
+            "dateAdded": "2025-12-13",
+            "isFeatured": false,
+            "imageUrl": "../assets/img/projects/id/pixel-heist.webp",
+            "githubUrl": "https://github.com/sulujulianto/pixel-heist-coop",
+            "liveUrl": "",
+            "techStack": [
+              "Next.js",
+              "TypeScript",
+              "Tailwind CSS",
+              "Firebase App Hosting",
+              "Project IDX",
+              "Google Gemini",
+              "Firestore"
+            ]
+          },
+          {
+            "title": "LokerLens AI",
+            "category": "fullstack-web",
+            "dateAdded": "2026-08-11",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/id/loker-lens-ai.webp",
+            "githubUrl": "https://github.com/sulujulianto/lokerlens-ai",
+            "liveUrl": "",
+            "techStack": [
+              "TypeScript",
+              "React 19",
+              "Vite",
+              "Node.js",
+              "Express",
+              "Tailwind CSS 4",
+              "Zod",
+              "Gemini API",
+              "OpenAI Responses API"
+            ]
           }
         ]
       },
       "zh": {
         "file": "assets/data/projects/projects-zh.json",
-        "sha256": "65dd0787afad5d9124f4cf12ec134a15076b089be08cf4699a5f1931b80c51fe",
+        "sha256": "7dd428a8c53ce83c46d4ce613373142c088999e194077c28f26c8cdcbc9df5b6",
         "counts": {
-          "total": 1,
-          "displayable": 0,
-          "placeholder": 1,
-          "featured": 0
+          "total": 7,
+          "displayable": 7,
+          "placeholder": 0,
+          "featured": 4
         },
         "effectiveFeatured": [
           {
-            "title": "",
-            "date": ""
+            "title": "LokerLens AI",
+            "date": "2026-08-11"
+          },
+          {
+            "title": "Sistem Informasi Wilayah Indonesia",
+            "date": "2025-12-04"
+          },
+          {
+            "title": "Atlas Country API",
+            "date": "2025-11-26"
+          },
+          {
+            "title": "Japan Travel",
+            "date": "2025-11-20"
           }
         ],
         "records": [
           {
-            "title": "",
-            "category": "",
-            "dateAdded": "",
+            "title": "Jejak Petualang",
+            "category": "fullstack-web",
+            "dateAdded": "2025-08-20",
             "isFeatured": false,
-            "imageUrl": "",
-            "githubUrl": "",
+            "imageUrl": "../assets/img/projects/id/jejakpetualang.webp",
+            "githubUrl": "https://github.com/sulujulianto/jejakpetualang",
             "liveUrl": "",
-            "techStack": []
+            "techStack": [
+              "PHP Native",
+              "MySQL",
+              "JavaScript",
+              "HTML5",
+              "CSS3"
+            ]
+          },
+          {
+            "title": "Nusantara Trans",
+            "category": "fullstack-web",
+            "dateAdded": "2025-11-19",
+            "isFeatured": false,
+            "imageUrl": "../assets/img/projects/id/nusantaratrans.webp",
+            "githubUrl": "https://github.com/sulujulianto/nusantaratrans",
+            "liveUrl": "",
+            "techStack": [
+              "PHP 8",
+              "PDO",
+              "MySQL",
+              "Bootstrap 5",
+              "JavaScript",
+              "CSS3"
+            ]
+          },
+          {
+            "title": "Japan Travel",
+            "category": "fullstack-web",
+            "dateAdded": "2025-11-20",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/id/japanese-travel.webp",
+            "githubUrl": "https://github.com/sulujulianto/japanesetravel",
+            "liveUrl": "",
+            "techStack": [
+              "PHP 8.3",
+              "Laravel 12",
+              "Inertia.js",
+              "Vue 3",
+              "TypeScript",
+              "Tailwind CSS",
+              "MySQL",
+              "Midtrans",
+              "PayPal",
+              "Docker"
+            ]
+          },
+          {
+            "title": "Atlas Country API",
+            "category": "backend-api",
+            "dateAdded": "2025-11-26",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/en/atlas-country-api.webp",
+            "githubUrl": "https://github.com/sulujulianto/atlas-country-api",
+            "liveUrl": "",
+            "techStack": [
+              "Python 3.12",
+              "FastAPI",
+              "Pydantic",
+              "Docker",
+              "GitHub Actions",
+              "Pytest"
+            ]
+          },
+          {
+            "title": "Sistem Informasi Wilayah Indonesia",
+            "category": "backend-api",
+            "dateAdded": "2025-12-04",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/id/sistem-wilayah-indonesia.webp",
+            "githubUrl": "https://github.com/sulujulianto/sistem-wilayah-indonesia",
+            "liveUrl": "",
+            "techStack": [
+              "Python 3.12",
+              "FastAPI",
+              "Docker",
+              "GitHub Actions",
+              "Pytest",
+              "Shell Script"
+            ]
+          },
+          {
+            "title": "Pixel Heist Co-op",
+            "category": "game-interactive",
+            "dateAdded": "2025-12-13",
+            "isFeatured": false,
+            "imageUrl": "../assets/img/projects/id/pixel-heist.webp",
+            "githubUrl": "https://github.com/sulujulianto/pixel-heist-coop",
+            "liveUrl": "",
+            "techStack": [
+              "Next.js",
+              "TypeScript",
+              "Tailwind CSS",
+              "Firebase App Hosting",
+              "Project IDX",
+              "Google Gemini",
+              "Firestore"
+            ]
+          },
+          {
+            "title": "LokerLens AI",
+            "category": "fullstack-web",
+            "dateAdded": "2026-08-11",
+            "isFeatured": true,
+            "imageUrl": "../assets/img/projects/id/loker-lens-ai.webp",
+            "githubUrl": "https://github.com/sulujulianto/lokerlens-ai",
+            "liveUrl": "",
+            "techStack": [
+              "TypeScript",
+              "React 19",
+              "Vite",
+              "Node.js",
+              "Express",
+              "Tailwind CSS 4",
+              "Zod",
+              "Gemini API",
+              "OpenAI Responses API"
+            ]
           }
         ]
       }
@@ -275,7 +614,7 @@
     "certificates": {
       "id": {
         "file": "assets/data/certificates/certificates-id.json",
-        "sha256": "1272281d91d8baa7b502629dfe8d8272b9145563038b7dea7d215c4713a680b7",
+        "sha256": "18857209c11a075a0cc2f1946cd728d84e99c9dcfcb1005cd72d92c99ec27a38",
         "counts": {
           "total": 12,
           "displayable": 12,

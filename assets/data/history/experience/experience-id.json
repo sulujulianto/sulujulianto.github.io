@@ -1,36 +1,30 @@
 [
   {
-    "id": "project-based-web-developer",
-    "start": "2025-11",
+    "id": "daily-freelance-operations",
+    "start": "2021-07",
     "end": null,
-    "title": "Web Developer (Berbasis Proyek)",
-    "organization": "Proyek Pengembangan Web Rahasia",
-    "location": "Indonesia / Remote",
-    "description": "Memulai keterlibatan melalui fase On-the-Job Training BBPVP Bekasi, kemudian berlanjut sebagai pekerjaan berbasis proyek berbayar. Menangani pemeliharaan, perapian, dan peningkatan kualitas situs web sesuai penugasan tanpa mengungkapkan identitas klien, sistem, atau hasil pekerjaan.",
+    "title": "Pekerja Harian Lepas (Freelance)",
+    "organization": "Berbagai Tempat dan Penugasan Harian",
+    "location": "Jakarta dan sekitarnya, Indonesia",
+    "description": "Menjalani berbagai pekerjaan harian lepas berbasis shift dan panggilan sejak Juli 2021 untuk membiayai kebutuhan keluarga sambil belajar mandiri pemrograman web hingga siap bekerja sebagai junior developer.",
     "highlights": [
-      "Memperbaiki dan merapikan tampilan serta konsistensi antarmuka situs.",
-      "Menyesuaikan responsivitas, struktur halaman, dan pengalaman pengguna.",
-      "Menangani bug dan perubahan berdasarkan tugas, pemeriksaan, serta revisi yang diberikan.",
-      "Menjaga kerahasiaan identitas situs, data, kode, dan sistem internal."
+      "Penjaga warnet: melayani pelanggan, memantau operasional, dan menangani kendala ringan pada 30–45 unit PC.",
+      "Penyortir paket dan staf gudang: membantu bongkar muat serta menyortir sekitar 200 paket per hari sesuai area pengiriman.",
+      "Staf laundry hotel: mencuci, melipat, dan menyiapkan pasokan linen harian untuk 10 hotel mitra.",
+      "Operasional lain: membantu distribusi barang di pasar, pekerjaan konstruksi ringan, produksi es balok, dan asisten dapur."
     ]
   },
   {
-    "id": "daily-freelance-operations",
-    "start": "2021",
-    "end": null,
-    "title": "Pekerja Harian Lepas & Operasional",
-    "organization": "Berbagai Tempat dan Penugasan Harian",
-    "location": "Jakarta dan sekitarnya, Indonesia",
-    "description": "Menjalani berbagai pekerjaan operasional berbasis panggilan dan shift sejak 2021. Saat ini aktif bekerja di pusat distribusi paket di Cakung sambil mempersiapkan transisi menuju pekerjaan tetap di bidang teknologi informasi.",
+    "id": "administrative-intern-pln",
+    "start": "2020-01",
+    "end": "2020-03",
+    "title": "Magang Administrasi (PKL)",
+    "organization": "PT PLN (Persero)",
+    "location": "Bekasi, Indonesia",
+    "description": "Melaksanakan Praktik Kerja Lapangan di bidang administrasi perkantoran dengan fokus pada digitalisasi arsip dan kerapian dokumen operasional.",
     "highlights": [
-      "Penjaga warnet: melayani pelanggan, menangani kendala ringan komputer, dan menjaga kebersihan area kerja.",
-      "Staf gudang dan penyortir barang: membantu bongkar muat, menyusun stok, serta menyortir paket berdasarkan wilayah pengiriman.",
-      "Pekerja pasar: membantu menurunkan dan menata barang dari truk maupun mobil boks.",
-      "Pekerja konstruksi ringan: membantu pekerjaan dasar bangunan dan menjaga kebersihan area proyek.",
-      "Staf laundry hotel: mencuci, melipat, dan menyiapkan linen untuk pengiriman harian.",
-      "Pekerja produksi es balok: mengambil hasil produksi dan memuatnya ke kendaraan pendingin untuk distribusi.",
-      "Asisten dapur: membersihkan peralatan, menyiapkan bahan tambahan, dan membantu penyajian hidangan.",
-      "Mengembangkan disiplin, tanggung jawab, kemampuan adaptasi, komunikasi, dan kerja tim dalam pekerjaan berbasis shift serta target waktu."
+      "Mendigitalisasi 100 berkas per hari secara mandiri atau 200 berkas per hari secara berpasangan menggunakan pemindai dokumen.",
+      "Mengelompokkan dan mengindeks dokumen fisik serta arsip digital agar mudah ditelusuri kembali oleh tim administrasi."
     ]
   }
 ]

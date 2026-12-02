@@ -22,7 +22,7 @@
       "documentTitle": "Sulu Edward Julianto — 全栈开发者",
       "hero": {
         "name": "Sulu Edward Julianto",
-        "tagline": "全栈开发者，专注于打造兼顾易用性、代码质量与可维护架构的端到端 Web 应用。",
+        "tagline": "初级全栈开发者：Laravel、React、Node.js、FastAPI 与自动化测试。",
         "downloadCv": "下载简历",
         "hireMe": "联系我",
         "profileImageAlt": "Sulu Edward 个人照片"
@@ -32,7 +32,7 @@
           "lead": "关于",
           "highlight": "我"
         },
-        "description": "我是一名拥有计算机与网络工程背景的全栈开发者，能够覆盖前端界面、后端服务、数据管理与部署等环节。我重视清晰的用户流程、可维护的代码、务实的测试，以及与产品需求相匹配的安全措施。本作品集呈现了我如何将需求转化为可运行的软件，并持续深化软件工程与系统设计实践。"
+        "description": "我是一名位于雅加达的初级全栈开发者，使用 Laravel、React、Node.js 和 FastAPI 构建 Web 应用。自 2021 年 7 月起，我在从事日结工作养家的同时坚持自学软件开发，并完成了 BBPVP Bekasi 与 PPKPI Jakarta 合计超过 800 小时的职业培训，取得两项 BNSP 认证。我注重编写团队可直接运行和验证的代码，涵盖 Laravel 项目中的 258 项 PHPUnit 测试、TypeScript 项目中的 324 项自动化测试以及 CI 流水线。所有代码仓库均已在 GitHub 公开，目前期望应聘雅加达线下或远程的初级开发岗位。"
       },
       "history": {
         "heading": {

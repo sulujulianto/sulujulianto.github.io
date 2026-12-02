@@ -1,14 +1,149 @@
 [
   {
-    "title": "",
-    "description": "",
-    "category": "",
-    "imageUrl": "",
-    "githubUrl": "",
+    "title": "Jejak Petualang",
+    "description": "面向 BNSP 能力认证构建的原生 PHP 户外装备电商应用，含商品目录、购物车、结账、订单记录与管理后台。",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/jejakpetualang.webp",
+    "githubUrl": "https://github.com/sulujulianto/jejakpetualang",
     "liveUrl": "",
-    "techStack": [],
-    "dateAdded": "",
-    "modalDescription": "",
-    "isFeatured": false
+    "techStack": [
+      "PHP Native",
+      "MySQL",
+      "JavaScript",
+      "HTML5",
+      "CSS3"
+    ],
+    "dateAdded": "2025-08-20",
+    "isFeatured": false,
+    "slug": "jejak-petualang",
+    "status": "published"
+  },
+  {
+    "title": "Nusantara Trans",
+    "description": "基于 PHP 8 的巴士订票平台，支持路线查询、可视化选座、临时占位、结账及运营管理后台。",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/nusantaratrans.webp",
+    "githubUrl": "https://github.com/sulujulianto/nusantaratrans",
+    "liveUrl": "",
+    "techStack": [
+      "PHP 8",
+      "PDO",
+      "MySQL",
+      "Bootstrap 5",
+      "JavaScript",
+      "CSS3"
+    ],
+    "dateAdded": "2025-11-19",
+    "isFeatured": false,
+    "slug": "nusantara-trans",
+    "status": "published"
+  },
+  {
+    "title": "Japan Travel",
+    "description": "基于 Laravel 12 的日本旅游与纪念品商店平台，具备已验证评价、管理员会话隔离及 258 项 PHPUnit 自动化测试。",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/japanese-travel.webp",
+    "githubUrl": "https://github.com/sulujulianto/japanesetravel",
+    "liveUrl": "",
+    "techStack": [
+      "PHP 8.3",
+      "Laravel 12",
+      "Inertia.js",
+      "Vue 3",
+      "TypeScript",
+      "Tailwind CSS",
+      "MySQL",
+      "Midtrans",
+      "PayPal",
+      "Docker"
+    ],
+    "dateAdded": "2025-11-20",
+    "isFeatured": true,
+    "slug": "japan-travel",
+    "status": "published"
+  },
+  {
+    "title": "Atlas Country API",
+    "description": "分层设计的 FastAPI 国家与首都数据后端，具备 Pydantic 校验、自动化测试及要求 85% 覆盖率的 CI 流程。",
+    "category": "backend-api",
+    "imageUrl": "../assets/img/projects/en/atlas-country-api.webp",
+    "githubUrl": "https://github.com/sulujulianto/atlas-country-api",
+    "liveUrl": "",
+    "techStack": [
+      "Python 3.12",
+      "FastAPI",
+      "Pydantic",
+      "Docker",
+      "GitHub Actions",
+      "Pytest"
+    ],
+    "dateAdded": "2025-11-26",
+    "isFeatured": true,
+    "slug": "atlas-country-api",
+    "status": "published"
+  },
+  {
+    "title": "Sistem Informasi Wilayah Indonesia",
+    "description": "基于 Python FastAPI 的 REST API 与 CLI，提供印尼 552 个行政区（38 省、416 县、98 市）数据及 ETag 缓存。",
+    "category": "backend-api",
+    "imageUrl": "../assets/img/projects/id/sistem-wilayah-indonesia.webp",
+    "githubUrl": "https://github.com/sulujulianto/sistem-wilayah-indonesia",
+    "liveUrl": "",
+    "techStack": [
+      "Python 3.12",
+      "FastAPI",
+      "Docker",
+      "GitHub Actions",
+      "Pytest",
+      "Shell Script"
+    ],
+    "dateAdded": "2025-12-04",
+    "isFeatured": true,
+    "slug": "sistem-informasi-wilayah-indonesia",
+    "status": "published"
+  },
+  {
+    "title": "Pixel Heist Co-op",
+    "description": "基于 Next.js 与 Firebase 的双人同机潜行合作游戏，为 DevFest Depok 2025 挑战赛三位优胜者之一。",
+    "category": "game-interactive",
+    "imageUrl": "../assets/img/projects/id/pixel-heist.webp",
+    "githubUrl": "https://github.com/sulujulianto/pixel-heist-coop",
+    "liveUrl": "",
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Firebase App Hosting",
+      "Project IDX",
+      "Google Gemini",
+      "Firestore"
+    ],
+    "dateAdded": "2025-12-13",
+    "isFeatured": false,
+    "slug": "pixel-heist-co-op",
+    "status": "published"
+  },
+  {
+    "title": "LokerLens AI",
+    "description": "覆盖 29 个职业方向、基于证据的求职准备助手，具备 Zod 校验、Gemini/OpenAI 适配器及 324 项自动化测试。",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/loker-lens-ai.webp",
+    "githubUrl": "https://github.com/sulujulianto/lokerlens-ai",
+    "liveUrl": "",
+    "techStack": [
+      "TypeScript",
+      "React 19",
+      "Vite",
+      "Node.js",
+      "Express",
+      "Tailwind CSS 4",
+      "Zod",
+      "Gemini API",
+      "OpenAI Responses API"
+    ],
+    "dateAdded": "2026-08-11",
+    "isFeatured": true,
+    "slug": "lokerlens-ai",
+    "status": "published"
   }
 ]

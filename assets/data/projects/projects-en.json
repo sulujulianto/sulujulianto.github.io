@@ -1,7 +1,70 @@
 [
   {
+    "title": "Jejak Petualang",
+    "description": "Native PHP outdoor gear e-commerce app with catalog, cart, checkout, order history, and admin panel built for BNSP competency assessment.",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/jejakpetualang.webp",
+    "githubUrl": "https://github.com/sulujulianto/jejakpetualang",
+    "liveUrl": "",
+    "techStack": [
+      "PHP Native",
+      "MySQL",
+      "JavaScript",
+      "HTML5",
+      "CSS3"
+    ],
+    "dateAdded": "2025-08-20",
+    "isFeatured": false,
+    "slug": "jejak-petualang",
+    "status": "published"
+  },
+  {
+    "title": "Nusantara Trans",
+    "description": "PHP 8 bus ticket booking platform with route search, visual seat map, temporary reservation, checkout, and operational admin dashboard.",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/nusantaratrans.webp",
+    "githubUrl": "https://github.com/sulujulianto/nusantaratrans",
+    "liveUrl": "",
+    "techStack": [
+      "PHP 8",
+      "PDO",
+      "MySQL",
+      "Bootstrap 5",
+      "JavaScript",
+      "CSS3"
+    ],
+    "dateAdded": "2025-11-19",
+    "isFeatured": false,
+    "slug": "nusantara-trans",
+    "status": "published"
+  },
+  {
+    "title": "Japan Travel",
+    "description": "Laravel 12 Japan travel and souvenir shop platform featuring verified reviews, isolated admin sessions, and 258 automated PHPUnit tests.",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/japanese-travel.webp",
+    "githubUrl": "https://github.com/sulujulianto/japanesetravel",
+    "liveUrl": "",
+    "techStack": [
+      "PHP 8.3",
+      "Laravel 12",
+      "Inertia.js",
+      "Vue 3",
+      "TypeScript",
+      "Tailwind CSS",
+      "MySQL",
+      "Midtrans",
+      "PayPal",
+      "Docker"
+    ],
+    "dateAdded": "2025-11-20",
+    "isFeatured": true,
+    "slug": "japan-travel",
+    "status": "published"
+  },
+  {
     "title": "Atlas Country API",
-    "description": "A production-oriented FastAPI backend for country and capital data, built with layered boundaries, strict validation, automated tests, and CI quality gates.",
+    "description": "Layered FastAPI backend for country and capital data with Pydantic validation, automated tests, and CI enforcing 85% minimum coverage.",
     "category": "backend-api",
     "imageUrl": "../assets/img/projects/en/atlas-country-api.webp",
     "githubUrl": "https://github.com/sulujulianto/atlas-country-api",
@@ -20,14 +83,67 @@
     "status": "published"
   },
   {
-    "title": "",
-    "description": "",
-    "category": "",
-    "imageUrl": "",
-    "githubUrl": "",
+    "title": "Sistem Informasi Wilayah Indonesia",
+    "description": "FastAPI REST API and CLI serving 552 Indonesian administrative regions (38 provinces, 416 regencies, 98 cities) with search, pagination, and ETag caching.",
+    "category": "backend-api",
+    "imageUrl": "../assets/img/projects/id/sistem-wilayah-indonesia.webp",
+    "githubUrl": "https://github.com/sulujulianto/sistem-wilayah-indonesia",
     "liveUrl": "",
-    "techStack": [],
-    "dateAdded": "",
-    "isFeatured": false
+    "techStack": [
+      "Python 3.12",
+      "FastAPI",
+      "Docker",
+      "GitHub Actions",
+      "Pytest",
+      "Shell Script"
+    ],
+    "dateAdded": "2025-12-04",
+    "isFeatured": true,
+    "slug": "sistem-informasi-wilayah-indonesia",
+    "status": "published"
+  },
+  {
+    "title": "Pixel Heist Co-op",
+    "description": "Two-player single-device stealth co-op game built with Next.js and Firebase; one of three Firebase Studio Challenge winners at DevFest Depok 2025.",
+    "category": "game-interactive",
+    "imageUrl": "../assets/img/projects/id/pixel-heist.webp",
+    "githubUrl": "https://github.com/sulujulianto/pixel-heist-coop",
+    "liveUrl": "",
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Firebase App Hosting",
+      "Project IDX",
+      "Google Gemini",
+      "Firestore"
+    ],
+    "dateAdded": "2025-12-13",
+    "isFeatured": false,
+    "slug": "pixel-heist-co-op",
+    "status": "published"
+  },
+  {
+    "title": "LokerLens AI",
+    "description": "Evidence-based job readiness assistant across 29 career tracks with Zod validation, Gemini/OpenAI adapters, and 324 automated tests.",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/loker-lens-ai.webp",
+    "githubUrl": "https://github.com/sulujulianto/lokerlens-ai",
+    "liveUrl": "",
+    "techStack": [
+      "TypeScript",
+      "React 19",
+      "Vite",
+      "Node.js",
+      "Express",
+      "Tailwind CSS 4",
+      "Zod",
+      "Gemini API",
+      "OpenAI Responses API"
+    ],
+    "dateAdded": "2026-08-11",
+    "isFeatured": true,
+    "slug": "lokerlens-ai",
+    "status": "published"
   }
 ]

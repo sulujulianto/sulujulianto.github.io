@@ -25,10 +25,8 @@
         { "id": "php", "label": "PHP", "icon": "php" },
         { "id": "laravel", "label": "Laravel", "icon": "laravel" },
         { "id": "nodejs", "label": "Node.js", "icon": "nodejs" },
-        { "id": "fastify", "label": "Fastify", "icon": "fastify", "darkInvert": true },
         { "id": "python", "label": "Python", "icon": "python" },
         { "id": "fastapi", "label": "FastAPI", "icon": "fastapi" },
-        { "id": "django", "label": "Django", "icon": "django" },
         { "id": "restApi", "label": "REST API", "labelKey": "restApi", "icon": "api" },
         { "id": "apiIntegration", "label": "API Integration", "labelKey": "apiIntegration", "icon": "integration" },
         { "id": "authenticationAuthorization", "label": "Authentication & Authorization", "labelKey": "authenticationAuthorization", "icon": "authentication" }
@@ -40,10 +38,7 @@
       "skills": [
         { "id": "mysql", "label": "MySQL", "icon": "mysql" },
         { "id": "postgresql", "label": "PostgreSQL", "icon": "postgresql" },
-        { "id": "mongodb", "label": "MongoDB", "icon": "mongodb" },
         { "id": "firebase", "label": "Firebase / Firestore", "icon": "firebase" },
-        { "id": "redis", "label": "Redis", "icon": "redis" },
-        { "id": "supabase", "label": "Supabase", "icon": "supabase" },
         { "id": "aws", "label": "AWS", "icon": "amazonwebservices" },
         { "id": "gcp", "label": "Google Cloud", "icon": "googlecloud" }
       ]
@@ -64,7 +59,6 @@
         { "id": "git", "label": "Git", "icon": "git" },
         { "id": "github", "label": "GitHub", "icon": "github", "darkInvert": true },
         { "id": "docker", "label": "Docker", "icon": "docker" },
-        { "id": "jenkins", "label": "Jenkins", "icon": "jenkins" },
         { "id": "githubActions", "label": "GitHub Actions", "icon": "githubactions" },
         { "id": "cicd", "label": "CI/CD", "labelKey": "cicd", "icon": "pipeline" },
         { "id": "automatedTesting", "label": "Automated Testing", "labelKey": "automatedTesting", "icon": "testing" },
@@ -91,10 +85,7 @@
       "headingKey": "mobileCurrentDevelopment",
       "skills": [
         { "id": "mobileDevelopment", "label": "Mobile Development", "labelKey": "mobileDevelopment", "icon": "mobile", "status": "planned" },
-        { "id": "systemDesign", "label": "System Design", "labelKey": "systemDesign", "icon": "system-design", "status": "activeDevelopment" },
-        { "id": "go", "label": "Go", "icon": "go", "status": "activeDevelopment" },
-        { "id": "gin", "label": "Gin", "icon": "gin", "status": "activeDevelopment" },
-        { "id": "java", "label": "Java", "icon": "java", "status": "activeDevelopment" }
+        { "id": "systemDesign", "label": "System Design", "labelKey": "systemDesign", "icon": "system-design", "status": "activeDevelopment" }
       ]
     }
   ]

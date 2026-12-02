@@ -34,7 +34,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Proyek ini bermula sebagai karya Juara Vibe Coding yang dibangun dengan Google AI Studio dan Gemini untuk pencari kerja yang baru memasuki bidang TI. Edisi tersebut tetap tersedia melalui tag v1.0.0. Kandidat V2 pada cabang utama mempertahankan pendekatan berbasis bukti, memperluas cakupan menjadi 29 rumpun karier, dan menyediakan adaptor Gemini maupun OpenAI di balik kontrak server yang sama."
+      "text": "Proyek ini bermula dari submission Juara Vibe Coding 2026 yang dibangun dengan Google AI Studio dan Gemini untuk pencari kerja yang baru memasuki bidang TI. Edisi V1 sempat berjalan di Google Cloud Run selama masa tantangan (tersedia pada tag v1.0.0) dan kini tidak aktif, sedangkan kandidat V2 pada cabang utama berstatus prarilis terverifikasi secara lokal dengan cakupan 29 rumpun karier serta adaptor Gemini maupun OpenAI di balik kontrak server yang sama."
     },
     {
       "type": "heading",

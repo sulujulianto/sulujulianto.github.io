@@ -9,12 +9,17 @@
     "description": "Mengikuti pelatihan berbasis proyek selama 363 jam yang mencakup pembelajaran daring, tatap muka, uji kompetensi, dan On-the-Job Training di lingkungan kerja.",
     "highlights": [
       "Membangun aplikasi full-stack menggunakan Node.js, React, REST API, MySQL, dan PostgreSQL.",
-      "Menerapkan Git workflow, pengujian, perbaikan bug, serta deployment dalam tugas berbasis proyek."
+      "Menerapkan Git workflow, pengujian, perbaikan bug, serta deployment dalam tugas berbasis proyek.",
+      "Selama fase OJT, membangun frontend admin dashboard tim (halaman dashboard, profil perusahaan, pesan kontak, mitra, pelatihan, layanan, testimoni, dan lapisan API Axios) melalui alur pull request."
     ],
     "links": [
       {
         "label": "Repository pelatihan BBPVP",
         "url": "https://github.com/sulujulianto/webdev-training-bbpvp-bekasi-2025"
+      },
+      {
+        "label": "Repository OJT frontend admin",
+        "url": "https://github.com/frontend-teams/pt-mpn-project-pbl-admin"
       }
     ]
   },

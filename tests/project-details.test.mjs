@@ -48,9 +48,13 @@ const allStrings = (value, output = []) => {
 };
 
 test('published status is explicit for every displayable project', () => {
-    assert.equal(projectRecords.length, 7);
+    const uniquePublishedSlugs = [...new Set(
+        projectRecords.filter((record) => record.status === 'published').map((record) => record.slug),
+    )].sort();
+    assert.equal(readJson('assets/data/projects/projects-id.json').filter((record) => record.title).length, 6);
+    assert.equal(readJson('assets/data/projects/projects-en.json').filter((record) => record.title).length, 7);
     assert.deepEqual(
-        projectRecords.filter((record) => record.status === 'published').map((record) => record.slug).sort(),
+        uniquePublishedSlugs,
         published.map((item) => item.slug).sort(),
     );
     for (const record of projectRecords) {
@@ -235,8 +239,9 @@ test('copywriting preserves documented limitations instead of overstating readin
     const wilayah = read('assets/data/project-details/id/sistem-informasi-wilayah-indonesia.json');
     const lokerlens = read('assets/data/project-details/id/lokerlens-ai.json');
 
-    assert.match(japan, /129 pengujian dan 509 assertion/);
+    assert.match(japan, /258 pengujian dan 2\.498 assertion/);
     assert.match(japan, /tidak mengklaim persentase coverage/);
+    assert.doesNotMatch(japan, /sandbox/i);
     assert.match(atlas, /85% threshold/);
     assert.match(atlas, /basic in-memory rate limiter/);
     assert.match(pixel, /belum menyediakan URL demo publik/);

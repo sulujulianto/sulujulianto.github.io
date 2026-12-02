@@ -22,7 +22,7 @@
       "documentTitle": "Sulu Edward Julianto — Full-Stack Developer",
       "hero": {
         "name": "Sulu Edward Julianto",
-        "tagline": "Full-Stack Developer building end-to-end web applications with a focus on usability, code quality, and maintainable architecture.",
+        "tagline": "Junior Full-Stack Developer building tested web apps with Laravel, React, Node.js.",
         "downloadCv": "Download CV",
         "hireMe": "Hire Me",
         "profileImageAlt": "Sulu Edward Profile Photo"
@@ -32,7 +32,7 @@
           "lead": "About",
           "highlight": "Me"
         },
-        "description": "I am a Full-Stack Developer with a background in Computer and Network Engineering. I build web applications across frontend interfaces, backend services, data management, and deployment. My work emphasizes clear user flows, maintainable code, practical testing, and security measures that match the product’s needs. This portfolio shows how I turn requirements into working software while deepening my practice in software engineering and system design."
+        "description": "I am a Junior Full-Stack Developer in Jakarta building web applications with Laravel, React, Node.js, and FastAPI. While working daily freelance jobs since July 2021 to support my family, I taught myself software development and completed over 800 hours of vocational training at BBPVP Bekasi and PPKPI Jakarta with two BNSP certifications. I write code teammates can run and verify, backed by 258 PHPUnit tests on Laravel, 324 automated tests on TypeScript, and CI pipelines. Every repository is public on GitHub. I am open to junior developer roles in Jakarta or remote."
       },
       "history": {
         "heading": {

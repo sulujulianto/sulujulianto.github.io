@@ -9,12 +9,17 @@
     "description": "完成 363 小时的项目制培训，内容包括线上及线下课程、能力考核，以及在工作环境中的在岗培训。",
     "highlights": [
       "使用 Node.js、React、REST API、MySQL 和 PostgreSQL 构建全栈应用。",
-      "在项目任务中实践 Git 工作流、测试、缺陷修复与部署。"
+      "在项目任务中实践 Git 工作流、测试、缺陷修复与部署。",
+      "在在岗培训期间，通过 Pull Request 协作构建团队管理后台前端（仪表盘、公司简介、联系消息、合作伙伴、培训、服务、用户评价页面及 Axios API 层）。"
     ],
     "links": [
       {
         "label": "BBPVP 培训代码仓库",
         "url": "https://github.com/sulujulianto/webdev-training-bbpvp-bekasi-2025"
+      },
+      {
+        "label": "OJT 管理后台前端仓库",
+        "url": "https://github.com/frontend-teams/pt-mpn-project-pbl-admin"
       }
     ]
   },

@@ -74,11 +74,28 @@ test('all locales preserve timeline facts while keeping their text in separate f
 });
 
 test('confidential project copy does not expose client, website, or regional identities', () => {
-    const confidentialCopy = locales
-        .map((locale) => JSON.stringify(parsed[locale].experience.find((item) => item.id === 'project-based-web-developer')))
+    const ojtCopy = locales
+        .map((locale) =>
+            JSON.stringify([
+                parsed[locale].experience,
+                parsed[locale].educationAndTraining.find((item) => item.id === 'bbpvp-full-stack-training'),
+            ]),
+        )
         .join('\n');
 
-    assert.doesNotMatch(confidentialCopy, /jawa\s*barat|west\s*java|\.go\.id|https?:\/\//i);
+    assert.doesNotMatch(ojtCopy, /jawa\s*barat|west\s*java|\.go\.id/i);
+    for (const locale of locales) {
+        assert.deepEqual(
+            parsed[locale].experience.map((item) => item.id),
+            ['daily-freelance-operations', 'administrative-intern-pln'],
+            locale,
+        );
+        const training = parsed[locale].educationAndTraining.find((item) => item.id === 'bbpvp-full-stack-training');
+        assert.ok(
+            training?.links?.some((link) => link.url === 'https://github.com/frontend-teams/pt-mpn-project-pbl-admin'),
+            locale,
+        );
+    }
 });
 
 test('history runtime groups by start year and renders accessible accordion controls', () => {

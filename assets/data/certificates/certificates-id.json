@@ -1,7 +1,7 @@
 [
   {
     "title": "Junior Web Developer (BNSP)",
-    "description": "Sertifikasi kompetensi BNSP untuk skema Pengembang Web Pratama, dengan fokus pada pembuatan antarmuka web, penulisan program terstruktur, pengelolaan kode, dan penggunaan library dalam proses pengembangan.",
+    "description": "Sertifikasi kompetensi nasional (BNSP) pada skema Pengembang Web Pratama yang menguji perancangan antarmuka web, pemrograman terstruktur, pengelolaan kode, dan penerapan library.",
     "category": "web-development",
     "imageUrl": "../assets/img/certificates/id/junior-web-developer-bnsp.webp",
     "fullImageUrl": "../assets/img/certificates/id/junior-web-developer-bnsp.webp",
@@ -11,7 +11,7 @@
   },
   {
     "title": "Web Development With Node.js and React (BNSP)",
-    "description": "Sertifikasi kompetensi BNSP pada bidang pengembangan perangkat lunak dengan kualifikasi pengembangan web menggunakan Node.js dan React, didukung pemodelan data, SQL, akses basis data, serta version control.",
+    "description": "Sertifikasi kompetensi nasional (BNSP) untuk pengembangan web full-stack dengan Node.js dan React, mencakup pemodelan data, SQL, akses basis data, dan version control.",
     "category": "web-development",
     "imageUrl": "../assets/img/certificates/id/web-development-with-node-js-and-react-bnsp.webp",
     "fullImageUrl": "../assets/img/certificates/id/web-development-with-node-js-and-react-bnsp.webp",
@@ -21,7 +21,7 @@
   },
   {
     "title": "Belajar Fundamental Deep Learning",
-    "description": "Program lanjutan yang membahas perancangan dan evaluasi jaringan saraf, transfer learning, pengelolaan eksperimen, serta penyesuaian hyperparameter untuk meningkatkan kinerja model.",
+    "description": "Pelatihan lanjutan yang melatih perancangan serta evaluasi neural network, transfer learning, pengelolaan eksperimen, dan tuning hyperparameter untuk meningkatkan akurasi model.",
     "category": "ai-data",
     "imageUrl": "../assets/img/certificates/id/belajar-fundamental-deep-learning.webp",
     "link": "https://www.dicoding.com/certificates/L4PQ2972OZO1",

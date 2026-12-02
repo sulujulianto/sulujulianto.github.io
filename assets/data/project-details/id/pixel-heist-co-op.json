@@ -14,7 +14,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Pixel Heist Co-op adalah game stealth multiplayer lokal berbasis browser yang dibuat untuk Firebase Studio Challenge pada DevFest Depok 2025. Proyek ini terpilih sebagai pemenang challenge dan menjadi bahan presentasi singkat di acara tersebut."
+      "text": "Pixel Heist Co-op adalah game stealth berbasis browser untuk dua pemain pada satu perangkat yang dibuat untuk Firebase Studio Challenge pada GDG Depok DevFest 2025. Proyek ini terpilih sebagai salah satu dari tiga pemenang challenge dan dipresentasikan dalam sesi lightning talk di Universitas Indonesia."
     },
     { "type": "heading", "level": 2, "text": "Kerja sama di satu layar" },
     {

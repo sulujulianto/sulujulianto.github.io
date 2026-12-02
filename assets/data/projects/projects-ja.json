@@ -1,38 +1,149 @@
 [
   {
-    "title": "",
-    "description": "",
-    "category": "",
-    "imageUrl": "",
-    "githubUrl": "",
+    "title": "Jejak Petualang",
+    "description": "BNSP技能認定向けに構築したNative PHP製アウトドア用品ECアプリ（カタログ、カート、注文履歴、管理画面）。",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/jejakpetualang.webp",
+    "githubUrl": "https://github.com/sulujulianto/jejakpetualang",
     "liveUrl": "",
-    "techStack": [],
-    "dateAdded": "",
-    "modalDescription": "",
-    "isFeatured": false
+    "techStack": [
+      "PHP Native",
+      "MySQL",
+      "JavaScript",
+      "HTML5",
+      "CSS3"
+    ],
+    "dateAdded": "2025-08-20",
+    "isFeatured": false,
+    "slug": "jejak-petualang",
+    "status": "published"
   },
   {
-    "title": "",
-    "description": "",
-    "category": "",
-    "imageUrl": "",
-    "githubUrl": "",
+    "title": "Nusantara Trans",
+    "description": "路線検索、座席マップ、一時予約、チェックアウト、管理画面を備えたPHP 8製バス予約プラットフォーム。",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/nusantaratrans.webp",
+    "githubUrl": "https://github.com/sulujulianto/nusantaratrans",
     "liveUrl": "",
-    "techStack": [],
-    "dateAdded": "",
-    "modalDescription": "",
-    "isFeatured": false
+    "techStack": [
+      "PHP 8",
+      "PDO",
+      "MySQL",
+      "Bootstrap 5",
+      "JavaScript",
+      "CSS3"
+    ],
+    "dateAdded": "2025-11-19",
+    "isFeatured": false,
+    "slug": "nusantara-trans",
+    "status": "published"
   },
   {
-    "title": "",
-    "description": "",
-    "category": "",
-    "imageUrl": "",
-    "githubUrl": "",
+    "title": "Japan Travel",
+    "description": "検証済みレビュー、管理セッション分離、258件のPHPUnit自動テストを備えたLaravel 12製日本観光・土産ショップ。",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/japanese-travel.webp",
+    "githubUrl": "https://github.com/sulujulianto/japanesetravel",
     "liveUrl": "",
-    "techStack": [],
-    "dateAdded": "",
-    "modalDescription": "",
-    "isFeatured": false
+    "techStack": [
+      "PHP 8.3",
+      "Laravel 12",
+      "Inertia.js",
+      "Vue 3",
+      "TypeScript",
+      "Tailwind CSS",
+      "MySQL",
+      "Midtrans",
+      "PayPal",
+      "Docker"
+    ],
+    "dateAdded": "2025-11-20",
+    "isFeatured": true,
+    "slug": "japan-travel",
+    "status": "published"
+  },
+  {
+    "title": "Atlas Country API",
+    "description": "Pydantic検証、自動テスト、カバレッジ85%以上を強制するCIを備えた階層型FastAPI国・首都API。",
+    "category": "backend-api",
+    "imageUrl": "../assets/img/projects/en/atlas-country-api.webp",
+    "githubUrl": "https://github.com/sulujulianto/atlas-country-api",
+    "liveUrl": "",
+    "techStack": [
+      "Python 3.12",
+      "FastAPI",
+      "Pydantic",
+      "Docker",
+      "GitHub Actions",
+      "Pytest"
+    ],
+    "dateAdded": "2025-11-26",
+    "isFeatured": true,
+    "slug": "atlas-country-api",
+    "status": "published"
+  },
+  {
+    "title": "Sistem Informasi Wilayah Indonesia",
+    "description": "インドネシア552行政区域（38州・416県・98市）をETagキャッシュ付きで提供するPython FastAPI REST API・CLI。",
+    "category": "backend-api",
+    "imageUrl": "../assets/img/projects/id/sistem-wilayah-indonesia.webp",
+    "githubUrl": "https://github.com/sulujulianto/sistem-wilayah-indonesia",
+    "liveUrl": "",
+    "techStack": [
+      "Python 3.12",
+      "FastAPI",
+      "Docker",
+      "GitHub Actions",
+      "Pytest",
+      "Shell Script"
+    ],
+    "dateAdded": "2025-12-04",
+    "isFeatured": true,
+    "slug": "sistem-informasi-wilayah-indonesia",
+    "status": "published"
+  },
+  {
+    "title": "Pixel Heist Co-op",
+    "description": "Next.jsとFirebase製の1台2人プレイ協力ステルスゲーム。DevFest Depok 2025受賞作3作品の1つ。",
+    "category": "game-interactive",
+    "imageUrl": "../assets/img/projects/id/pixel-heist.webp",
+    "githubUrl": "https://github.com/sulujulianto/pixel-heist-coop",
+    "liveUrl": "",
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Firebase App Hosting",
+      "Project IDX",
+      "Google Gemini",
+      "Firestore"
+    ],
+    "dateAdded": "2025-12-13",
+    "isFeatured": false,
+    "slug": "pixel-heist-co-op",
+    "status": "published"
+  },
+  {
+    "title": "LokerLens AI",
+    "description": "Zod検証、Gemini/OpenAIアダプタ、324件の自動テストを備え、29職種に対応する根拠ベースの就職準備支援アプリ。",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/loker-lens-ai.webp",
+    "githubUrl": "https://github.com/sulujulianto/lokerlens-ai",
+    "liveUrl": "",
+    "techStack": [
+      "TypeScript",
+      "React 19",
+      "Vite",
+      "Node.js",
+      "Express",
+      "Tailwind CSS 4",
+      "Zod",
+      "Gemini API",
+      "OpenAI Responses API"
+    ],
+    "dateAdded": "2026-08-11",
+    "isFeatured": true,
+    "slug": "lokerlens-ai",
+    "status": "published"
   }
 ]

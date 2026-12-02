@@ -9,12 +9,17 @@
     "description": "オンライン授業、対面授業、技能評価、職場でのOJTを含む363時間のプロジェクト型訓練を修了しました。",
     "highlights": [
       "Node.js、React、REST API、MySQL、PostgreSQLを用いたフルスタックアプリケーションを開発。",
-      "プロジェクト課題を通じてGitワークフロー、テスト、不具合修正、デプロイを実践。"
+      "プロジェクト課題を通じてGitワークフロー、テスト、不具合修正、デプロイを実践。",
+      "OJT期間中、チームの管理画面フロントエンド（ダッシュボード、企業概要、お問い合わせ、パートナー、研修、サービス、お客様の声の各画面とAxios API層）をプルリクエスト経由で構築。"
     ],
     "links": [
       {
         "label": "BBPVP訓練リポジトリ",
         "url": "https://github.com/sulujulianto/webdev-training-bbpvp-bekasi-2025"
+      },
+      {
+        "label": "OJT管理画面フロントエンド",
+        "url": "https://github.com/frontend-teams/pt-mpn-project-pbl-admin"
       }
     ]
   },

@@ -3,7 +3,7 @@
   "slug": "atlas-country-api",
   "contentLanguage": "en",
   "title": "Atlas Country API",
-  "summary": "A production-oriented FastAPI backend for querying country and capital data through validated, layered, and testable application boundaries.",
+  "summary": "Layered FastAPI backend for country and capital data with Pydantic validation, automated tests, and a CI pipeline enforcing 85% minimum coverage.",
   "category": "backend-api",
   "hero": {
     "src": "/assets/img/projects/en/atlas-country-api.webp",

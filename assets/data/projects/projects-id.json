@@ -1,7 +1,7 @@
 [
   {
     "title": "Jejak Petualang",
-    "description": "Aplikasi e-commerce peralatan outdoor berbasis PHP Native yang mencakup katalog, keranjang, checkout, riwayat pesanan, dan panel admin; dikembangkan untuk asesmen kompetensi BNSP.",
+    "description": "Aplikasi e-commerce peralatan outdoor PHP Native dengan katalog, keranjang, checkout, riwayat pesanan, dan panel admin untuk uji kompetensi BNSP.",
     "category": "fullstack-web",
     "imageUrl": "../assets/img/projects/id/jejakpetualang.webp",
     "githubUrl": "https://github.com/sulujulianto/jejakpetualang",
@@ -20,7 +20,7 @@
   },
   {
     "title": "Nusantara Trans",
-    "description": "Platform pemesanan tiket bus dengan pencarian rute, denah kursi visual, reservasi sementara, checkout, tiket pengguna, dan dashboard operasional admin.",
+    "description": "Platform pemesanan tiket bus PHP 8 dengan pencarian rute, denah kursi visual, reservasi sementara, checkout, dan dashboard admin.",
     "category": "fullstack-web",
     "imageUrl": "../assets/img/projects/id/nusantaratrans.webp",
     "githubUrl": "https://github.com/sulujulianto/nusantaratrans",
@@ -39,32 +39,32 @@
     "status": "published"
   },
   {
-  "title": "Japan Travel",
-  "description": "Platform penjelajahan destinasi wisata Jepang dan toko suvenir online yang memisahkan eksplorasi pengguna dari alur transaksi. Dilengkapi ulasan terverifikasi, isolasi sesi admin, serta integrasi pembayaran Midtrans dan PayPal dalam lingkungan pengujian.",
-  "category": "fullstack-web",
-  "imageUrl": "../assets/img/projects/id/japanese-travel.webp",
-  "githubUrl": "https://github.com/sulujulianto/japanesetravel",
-  "liveUrl": "",
-  "techStack": [
-    "PHP 8.3",
-    "Laravel 12",
-    "Inertia.js",
-    "Vue 3",
-    "TypeScript",
-    "Tailwind CSS",
-    "MySQL",
-    "Midtrans",
-    "PayPal",
-    "Docker"
-  ],
-  "dateAdded": "2025-11-20",
-  "isFeatured": true,
-  "slug": "japan-travel",
-  "status": "published"
+    "title": "Japan Travel",
+    "description": "Platform wisata Jepang dan toko suvenir Laravel 12 dengan ulasan terverifikasi, pemisahan sesi admin, dan 258 tes PHPUnit otomatis.",
+    "category": "fullstack-web",
+    "imageUrl": "../assets/img/projects/id/japanese-travel.webp",
+    "githubUrl": "https://github.com/sulujulianto/japanesetravel",
+    "liveUrl": "",
+    "techStack": [
+      "PHP 8.3",
+      "Laravel 12",
+      "Inertia.js",
+      "Vue 3",
+      "TypeScript",
+      "Tailwind CSS",
+      "MySQL",
+      "Midtrans",
+      "PayPal",
+      "Docker"
+    ],
+    "dateAdded": "2025-11-20",
+    "isFeatured": true,
+    "slug": "japan-travel",
+    "status": "published"
   },
   {
     "title": "Sistem Informasi Wilayah Indonesia",
-    "description": "REST API dan CLI untuk snapshot data administratif Indonesia yang mencakup 38 provinsi, 416 kabupaten, dan 98 kota, dengan pencarian, paginasi, metadata, dan caching ETag.",
+    "description": "REST API dan CLI Python FastAPI untuk data 552 wilayah administratif Indonesia (38 provinsi, 416 kabupaten, 98 kota) dengan ETag caching.",
     "category": "backend-api",
     "imageUrl": "../assets/img/projects/id/sistem-wilayah-indonesia.webp",
     "githubUrl": "https://github.com/sulujulianto/sistem-wilayah-indonesia",
@@ -84,7 +84,7 @@
   },
   {
     "title": "Pixel Heist Co-op",
-    "description": "Game stealth co-op untuk dua pemain pada satu perangkat, dibangun dengan Next.js dan Firebase serta terpilih sebagai pemenang Firebase Studio Challenge di DevFest Depok 2025.",
+    "description": "Game stealth co-op dua pemain pada satu perangkat berbasis Next.js dan Firebase; salah satu dari tiga pemenang DevFest Depok 2025.",
     "category": "game-interactive",
     "imageUrl": "../assets/img/projects/id/pixel-heist.webp",
     "githubUrl": "https://github.com/sulujulianto/pixel-heist-coop",
@@ -105,7 +105,7 @@
   },
   {
     "title": "LokerLens AI",
-    "description": "Asisten kesiapan kerja berbasis bukti untuk pelamar entry-level dan vokasi Indonesia. Kandidat V2 membandingkan profil dengan lowongan pada 29 rumpun karier, memperkirakan keselarasan, memetakan kesenjangan, dan menyusun langkah pengembangan tanpa memprediksi hasil rekrutmen.",
+    "description": "Asisten kesiapan kerja berbasis bukti untuk pelamar entry-level pada 29 rumpun karier dengan validasi Zod, adapter Gemini/OpenAI, dan 324 tes otomatis.",
     "category": "fullstack-web",
     "imageUrl": "../assets/img/projects/id/loker-lens-ai.webp",
     "githubUrl": "https://github.com/sulujulianto/lokerlens-ai",

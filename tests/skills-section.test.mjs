@@ -42,22 +42,26 @@ test('localized skills heading keeps visible fallback text and a highlighted seg
 test('all original technologies remain and the supported additions are present', () => {
     const ids = new Set(allSkills.map((skill) => skill.id));
     const expected = [
-        'html5', 'css3', 'react', 'vue', 'tailwind', 'nodejs', 'nextjs', 'laravel', 'django', 'gin',
-        'mysql', 'postgresql', 'mongodb', 'firebase', 'javascript', 'python', 'php', 'go', 'windows',
-        'linux', 'git', 'github', 'vsCode', 'aws', 'gcp', 'docker', 'jenkins', 'windowsServer',
-        'cisco', 'linuxServer', 'tcpIp', 'typescript', 'vite', 'fastify', 'fastapi', 'redis',
-        'supabase', 'java', 'mobileDevelopment', 'systemDesign', 'secureCoding', 'owasp',
+        'html5', 'css3', 'react', 'vue', 'tailwind', 'nodejs', 'nextjs', 'laravel',
+        'mysql', 'postgresql', 'firebase', 'javascript', 'python', 'php', 'windows',
+        'linux', 'git', 'github', 'vsCode', 'aws', 'gcp', 'docker',
+        'windowsServer', 'cisco', 'linuxServer', 'tcpIp', 'typescript', 'vite', 'fastapi',
+        'mobileDevelopment', 'systemDesign', 'secureCoding', 'owasp',
         'apiSecurity', 'inputValidation', 'csrfProtection', 'preparedStatements', 'rateLimiting',
         'webhookVerification', 'idempotency', 'githubActions', 'automatedTesting', 'pytest',
     ];
     assert.deepEqual(expected.filter((id) => !ids.has(id)), []);
+    for (const removed of ['fastify', 'django', 'jenkins', 'redis', 'supabase', 'mongodb', 'go', 'java', 'gin']) {
+        assert.equal(ids.has(removed), false, `${removed} should be removed`);
+    }
     assert.equal(ids.size, allSkills.length, 'skill ids must be unique');
 });
 
 test('learning and planned work are labelled honestly', () => {
     const current = Object.fromEntries(groupsById['mobile-current'].skills.map((skill) => [skill.id, skill.status]));
+    assert.deepEqual(Object.keys(current), ['mobileDevelopment', 'systemDesign']);
     assert.equal(current.mobileDevelopment, 'planned');
-    for (const id of ['systemDesign', 'go', 'gin', 'java']) assert.equal(current[id], 'activeDevelopment');
+    assert.equal(current.systemDesign, 'activeDevelopment');
     for (const catalog of locales) {
         assert.ok(catalog.pages.home.skills.accordion.statuses.activeDevelopment.trim());
         assert.ok(catalog.pages.home.skills.accordion.statuses.planned.trim());

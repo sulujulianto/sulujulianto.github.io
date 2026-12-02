@@ -3,7 +3,7 @@
   "slug": "japan-travel",
   "contentLanguage": "id",
   "title": "Japan Travel",
-  "summary": "Aplikasi web Laravel 12 yang memadukan penemuan destinasi Jepang, ulasan terverifikasi, toko suvenir, dan integrasi gateway pembayaran sandbox.",
+  "summary": "Aplikasi web Laravel 12 yang memadukan penemuan destinasi Jepang, ulasan terverifikasi, toko suvenir, dan integrasi gateway pembayaran.",
   "category": "fullstack-web",
   "hero": {
     "src": "/assets/img/projects/id/japanese-travel.webp",
@@ -58,7 +58,7 @@
     {
       "type": "image",
       "src": "/assets/img/project-details/japan-travel/checkout.webp",
-      "alt": "Checkout sandbox Japan Travel",
+      "alt": "Halaman checkout Japan Travel",
       "caption": "Checkout memperlihatkan struktur integrasi pembayaran dalam lingkungan pengujian."
     },
     { "type": "heading", "level": 2, "text": "Admin, media, dan pengalaman operasional" },
@@ -82,7 +82,7 @@
     {
       "type": "list",
       "items": [
-        "Baseline repositori mendokumentasikan 129 pengujian dan 509 assertion.",
+        "Baseline repositori mendokumentasikan 258 pengujian dan 2.498 assertion.",
         "GitHub Actions menjalankan instalasi dependensi, build aset, pemeriksaan format, analisis statis, pengujian, dan audit dependensi.",
         "Skenario pengujian mencakup autentikasi, locale, katalog, keranjang, checkout, webhook pembayaran, admin, media, dan transisi status pesanan.",
         "Repositori tidak mengklaim persentase coverage karena driver coverage tidak menjadi bagian dari setup ringan bawaan."
@@ -91,7 +91,7 @@
     {
       "type": "callout",
       "title": "Status publik",
-      "text": "Konfigurasi Docker, skrip deployment, dan checklist staging tersedia lengkap. Namun demo publik serta akun sandbox aktif belum dipublikasikan, sehingga tautan Live Demo sengaja dikosongkan."
+      "text": "Konfigurasi Docker, skrip deployment, dan checklist staging tersedia lengkap. Namun integrasi Midtrans dan PayPal belum divalidasi dengan akun eksternal serta demo publik belum tersedia, sehingga tautan Live Demo sengaja dikosongkan."
     }
   ],
   "links": {
