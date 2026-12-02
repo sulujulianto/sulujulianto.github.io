@@ -71,7 +71,8 @@
         const mobileMenu = document.getElementById('mobile-menu');
         if (navbarToggle && mobileMenu) {
             navbarToggle.addEventListener('click', () => {
-                mobileMenu.classList.toggle('hidden');
+                const isHidden = mobileMenu.classList.toggle('hidden');
+                navbarToggle.setAttribute('aria-expanded', String(!isHidden));
             });
         }
 
@@ -94,6 +95,7 @@
 
                     if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
                         mobileMenu.classList.add('hidden');
+                        if (navbarToggle) navbarToggle.setAttribute('aria-expanded', 'false');
                     }
                     history.pushState(null, '', `${targetUrl.pathname}${targetUrl.search}${targetUrl.hash}`);
                 }

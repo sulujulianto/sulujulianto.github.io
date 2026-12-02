@@ -25,12 +25,14 @@
     <meta name="twitter:image:alt" content="Tampilan platform Nusantara Trans" />
     <meta name="theme-color" content="#0f2748" />
     <link rel="icon" href="/assets/img/icon.png" type="image/png" />
+    <script>!function(){var e=document.documentElement;try{var t=localStorage.getItem('theme');(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))?e.classList.add('dark'):e.classList.remove('dark')}catch(_){}}();</script>
     <link rel="stylesheet" href="/assets/css/output.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script src="/assets/js/theme.js"></script>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" /></noscript>
+    <script src="/assets/js/theme.js" defer></script>
     <script src="/assets/js/dist/language-resolver.js" defer></script>
     <script src="/assets/js/dist/locale-manager.js" defer></script>
 </head>
@@ -50,23 +52,23 @@
 
                 <div class="language-picker language-picker-desktop" data-language-picker>
                     <button id="language-selector-desktop" type="button" data-language-selector class="language-trigger" aria-label="Pilih bahasa: Bahasa Indonesia" aria-haspopup="listbox" aria-expanded="false" aria-controls="language-menu-desktop">
-                        <i class="fas fa-globe language-picker-icon" aria-hidden="true"></i>
+                        <svg class="fa-svg language-picker-icon" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M352 256c0 22.2-1.2 43.6-3.3 64H163.3c-2.2-20.4-3.3-41.8-3.3-64s1.2-43.6 3.3-64H348.7c2.2 20.4 3.3 41.8 3.3 64zm28.8-64H503.9c5.3 20.5 8.1 41.9 8.1 64s-2.8 43.5-8.1 64H380.8c2.1-20.6 3.2-42 3.2-64s-1.1-43.4-3.2-64zm112.6-32H376.7c-10-63.9-29.8-117.4-55.3-151.6c78.3 20.7 142 77.5 171.9 151.6zm-149.1 0H167.7c6.1-36.4 15.5-68.6 27-94.7c10.5-23.6 22.2-40.7 33.5-51.5C239.4 3.2 248.7 0 256 0s16.6 3.2 27.8 13.8c11.3 10.8 23 27.9 33.5 51.5c11.6 26 20.9 58.2 27 94.7zm-209 0H18.6C48.6 85.9 112.2 29.1 190.6 8.4C165.1 42.6 145.3 96.1 135.3 160zM8.1 192H131.2c-2.1 20.6-3.2 42-3.2 64s1.1 43.4 3.2 64H8.1C2.8 299.5 0 278.1 0 256s2.8-43.5 8.1-64zM194.7 446.6c-11.6-26-20.9-58.2-27-94.6H344.3c-6.1 36.4-15.5 68.6-27 94.6c-10.5 23.6-22.2 40.7-33.5 51.5C272.6 508.8 263.3 512 256 512s-16.6-3.2-27.8-13.8c-11.3-10.8-23-27.9-33.5-51.5zM135.3 352c10 63.9 29.8 117.4 55.3 151.6C112.2 482.9 48.6 426.1 18.6 352H135.3zm358.1 0c-30 74.1-93.6 130.9-171.9 151.6c25.5-34.2 45.2-87.7 55.3-151.6H493.4z"/></svg>
                         <span class="language-current" data-language-current>Bahasa Indonesia</span>
-                        <i class="fas fa-chevron-down language-picker-chevron" aria-hidden="true"></i>
+                        <svg class="fa-svg language-picker-chevron" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"/></svg>
                     </button>
                     <div id="language-menu-desktop" data-language-menu class="language-menu" role="listbox" aria-label="Pilih bahasa" hidden>
-                        <button type="button" class="language-option" data-language-option="id" role="option" aria-selected="true"><span>Bahasa Indonesia</span><i class="fas fa-check language-option-check" aria-hidden="true"></i></button>
-                        <button type="button" class="language-option" data-language-option="en" role="option" aria-selected="false"><span>English</span><i class="fas fa-check language-option-check" aria-hidden="true"></i></button>
-                        <button type="button" class="language-option" data-language-option="ja" role="option" aria-selected="false"><span>日本語</span><i class="fas fa-check language-option-check" aria-hidden="true"></i></button>
-                        <button type="button" class="language-option" data-language-option="zh" role="option" aria-selected="false"><span>中文</span><i class="fas fa-check language-option-check" aria-hidden="true"></i></button>
+                        <button type="button" class="language-option" data-language-option="id" role="option" aria-selected="true"><span>Bahasa Indonesia</span><svg class="fa-svg language-option-check" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg></button>
+                        <button type="button" class="language-option" data-language-option="en" role="option" aria-selected="false"><span>English</span><svg class="fa-svg language-option-check" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg></button>
+                        <button type="button" class="language-option" data-language-option="ja" role="option" aria-selected="false"><span>日本語</span><svg class="fa-svg language-option-check" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg></button>
+                        <button type="button" class="language-option" data-language-option="zh" role="option" aria-selected="false"><span>中文</span><svg class="fa-svg language-option-check" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg></button>
                     </div>
                 </div>
 
                 <label id="theme-toggle" class="theme-switch-wrapper" data-i18n-attr="aria-label:pages.notFound.themeToggle">
-                    <input id="theme-toggle-checkbox" type="checkbox" />
+                    <input id="theme-toggle-checkbox" type="checkbox" aria-label="Ganti tema" data-i18n-attr="aria-label:pages.notFound.themeToggle" />
                     <span class="slider" aria-hidden="true">
-                        <i id="icon-sun" class="fas fa-sun icon-inside icon-sun-on-slider"></i>
-                        <i id="icon-moon" class="fas fa-moon icon-inside icon-moon-on-slider hidden"></i>
+                        <svg id="icon-sun" class="fa-svg icon-inside icon-sun-on-slider" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M361.5 1.2c5 2.1 8.6 6.6 9.6 11.9L391 121l107.9 19.8c5.3 1 9.8 4.6 11.9 9.6s1.5 10.7-1.6 15.2L446.9 256l62.3 90.3c3.1 4.5 3.7 10.2 1.6 15.2s-6.6 8.6-11.9 9.6L391 391 371.1 498.9c-1 5.3-4.6 9.8-9.6 11.9s-10.7 1.5-15.2-1.6L256 446.9l-90.3 62.3c-4.5 3.1-10.2 3.7-15.2 1.6s-8.6-6.6-9.6-11.9L121 391 13.1 371.1c-5.3-1-9.8-4.6-11.9-9.6s-1.5-10.7 1.6-15.2L65.1 256 2.8 165.7c-3.1-4.5-3.7-10.2-1.6-15.2s6.6-8.6 11.9-9.6L121 121 140.9 13.1c1-5.3 4.6-9.8 9.6-11.9s10.7-1.5 15.2 1.6L256 65.1 346.3 2.8c4.5-3.1 10.2-3.7 15.2-1.6zM160 256a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zm224 0a128 128 0 1 0 -256 0 128 128 0 1 0 256 0z"/></svg>
+                        <svg id="icon-moon" class="fa-svg icon-inside icon-moon-on-slider hidden" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M223.5 32C100 32 0 132.3 0 256S100 480 223.5 480c60.6 0 115.5-24.2 155.8-63.4c5-4.9 6.3-12.5 3.1-18.7s-10.1-9.7-17-8.5c-9.8 1.7-19.8 2.6-30.1 2.6c-96.9 0-175.5-78.8-175.5-176c0-65.8 36-123.1 89.3-153.3c6.1-3.5 9.2-10.5 7.7-17.3s-7.3-11.9-14.3-12.5c-6.3-.5-12.6-.8-19-.8z"/></svg>
                     </span>
                 </label>
             </nav>
@@ -74,26 +76,26 @@
             <div class="flex shrink-0 items-center gap-2 md:hidden">
                 <div class="language-picker language-picker-mobile" data-language-picker>
                     <button id="language-selector-mobile" type="button" data-language-selector class="language-trigger" aria-label="Pilih bahasa: Bahasa Indonesia" aria-haspopup="listbox" aria-expanded="false" aria-controls="language-menu-mobile">
-                        <i class="fas fa-globe language-picker-icon" aria-hidden="true"></i>
+                        <svg class="fa-svg language-picker-icon" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M352 256c0 22.2-1.2 43.6-3.3 64H163.3c-2.2-20.4-3.3-41.8-3.3-64s1.2-43.6 3.3-64H348.7c2.2 20.4 3.3 41.8 3.3 64zm28.8-64H503.9c5.3 20.5 8.1 41.9 8.1 64s-2.8 43.5-8.1 64H380.8c2.1-20.6 3.2-42 3.2-64s-1.1-43.4-3.2-64zm112.6-32H376.7c-10-63.9-29.8-117.4-55.3-151.6c78.3 20.7 142 77.5 171.9 151.6zm-149.1 0H167.7c6.1-36.4 15.5-68.6 27-94.7c10.5-23.6 22.2-40.7 33.5-51.5C239.4 3.2 248.7 0 256 0s16.6 3.2 27.8 13.8c11.3 10.8 23 27.9 33.5 51.5c11.6 26 20.9 58.2 27 94.7zm-209 0H18.6C48.6 85.9 112.2 29.1 190.6 8.4C165.1 42.6 145.3 96.1 135.3 160zM8.1 192H131.2c-2.1 20.6-3.2 42-3.2 64s1.1 43.4 3.2 64H8.1C2.8 299.5 0 278.1 0 256s2.8-43.5 8.1-64zM194.7 446.6c-11.6-26-20.9-58.2-27-94.6H344.3c-6.1 36.4-15.5 68.6-27 94.6c-10.5 23.6-22.2 40.7-33.5 51.5C272.6 508.8 263.3 512 256 512s-16.6-3.2-27.8-13.8c-11.3-10.8-23-27.9-33.5-51.5zM135.3 352c10 63.9 29.8 117.4 55.3 151.6C112.2 482.9 48.6 426.1 18.6 352H135.3zm358.1 0c-30 74.1-93.6 130.9-171.9 151.6c25.5-34.2 45.2-87.7 55.3-151.6H493.4z"/></svg>
                         <span class="language-current" data-language-current>ID</span>
-                        <i class="fas fa-chevron-down language-picker-chevron" aria-hidden="true"></i>
+                        <svg class="fa-svg language-picker-chevron" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"/></svg>
                     </button>
                     <div id="language-menu-mobile" data-language-menu class="language-menu" role="listbox" aria-label="Pilih bahasa" hidden>
-                        <button type="button" class="language-option" data-language-option="id" role="option" aria-label="Bahasa Indonesia" aria-selected="true"><span>ID</span><i class="fas fa-check language-option-check" aria-hidden="true"></i></button>
-                        <button type="button" class="language-option" data-language-option="en" role="option" aria-label="English" aria-selected="false"><span>EN</span><i class="fas fa-check language-option-check" aria-hidden="true"></i></button>
-                        <button type="button" class="language-option" data-language-option="ja" role="option" aria-label="日本語" aria-selected="false"><span>JP</span><i class="fas fa-check language-option-check" aria-hidden="true"></i></button>
-                        <button type="button" class="language-option" data-language-option="zh" role="option" aria-label="中文" aria-selected="false"><span>CH</span><i class="fas fa-check language-option-check" aria-hidden="true"></i></button>
+                        <button type="button" class="language-option" data-language-option="id" role="option" aria-label="Bahasa Indonesia" aria-selected="true"><span>ID</span><svg class="fa-svg language-option-check" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg></button>
+                        <button type="button" class="language-option" data-language-option="en" role="option" aria-label="English" aria-selected="false"><span>EN</span><svg class="fa-svg language-option-check" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg></button>
+                        <button type="button" class="language-option" data-language-option="ja" role="option" aria-label="日本語" aria-selected="false"><span>JP</span><svg class="fa-svg language-option-check" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg></button>
+                        <button type="button" class="language-option" data-language-option="zh" role="option" aria-label="中文" aria-selected="false"><span>CH</span><svg class="fa-svg language-option-check" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg></button>
                     </div>
                 </div>
 
                 <label id="theme-toggle-nav" class="theme-switch-wrapper" data-i18n-attr="aria-label:pages.notFound.themeToggle">
-                    <input id="theme-toggle-nav-checkbox" type="checkbox" />
+                    <input id="theme-toggle-nav-checkbox" type="checkbox" aria-label="Ganti tema" data-i18n-attr="aria-label:pages.notFound.themeToggle" />
                     <span class="slider" aria-hidden="true">
-                        <i id="icon-sun-nav" class="fas fa-sun icon-inside icon-sun-on-slider"></i>
-                        <i id="icon-moon-nav" class="fas fa-moon icon-inside icon-moon-on-slider hidden"></i>
+                        <svg id="icon-sun-nav" class="fa-svg icon-inside icon-sun-on-slider" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M361.5 1.2c5 2.1 8.6 6.6 9.6 11.9L391 121l107.9 19.8c5.3 1 9.8 4.6 11.9 9.6s1.5 10.7-1.6 15.2L446.9 256l62.3 90.3c3.1 4.5 3.7 10.2 1.6 15.2s-6.6 8.6-11.9 9.6L391 391 371.1 498.9c-1 5.3-4.6 9.8-9.6 11.9s-10.7 1.5-15.2-1.6L256 446.9l-90.3 62.3c-4.5 3.1-10.2 3.7-15.2 1.6s-8.6-6.6-9.6-11.9L121 391 13.1 371.1c-5.3-1-9.8-4.6-11.9-9.6s-1.5-10.7 1.6-15.2L65.1 256 2.8 165.7c-3.1-4.5-3.7-10.2-1.6-15.2s6.6-8.6 11.9-9.6L121 121 140.9 13.1c1-5.3 4.6-9.8 9.6-11.9s10.7-1.5 15.2 1.6L256 65.1 346.3 2.8c4.5-3.1 10.2-3.7 15.2-1.6zM160 256a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zm224 0a128 128 0 1 0 -256 0 128 128 0 1 0 256 0z"/></svg>
+                        <svg id="icon-moon-nav" class="fa-svg icon-inside icon-moon-on-slider hidden" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M223.5 32C100 32 0 132.3 0 256S100 480 223.5 480c60.6 0 115.5-24.2 155.8-63.4c5-4.9 6.3-12.5 3.1-18.7s-10.1-9.7-17-8.5c-9.8 1.7-19.8 2.6-30.1 2.6c-96.9 0-175.5-78.8-175.5-176c0-65.8 36-123.1 89.3-153.3c6.1-3.5 9.2-10.5 7.7-17.3s-7.3-11.9-14.3-12.5c-6.3-.5-12.6-.8-19-.8z"/></svg>
                     </span>
                 </label>
-                <button id="navbar-toggle" type="button" class="project-mobile-toggle" aria-label="Open navigation"><i class="fas fa-bars" aria-hidden="true"></i></button>
+                <button id="navbar-toggle" type="button" class="project-mobile-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu"><svg class="fa-svg" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></button>
             </div>
         </div>
 
@@ -122,7 +124,7 @@
         </p>
     </footer>
 
-    <button id="to-top-btn" type="button" class="project-to-top fixed bottom-6 right-6 hidden" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></button>
+    <button id="to-top-btn" type="button" class="project-to-top fixed bottom-6 right-6 hidden" aria-label="Back to top"><svg class="fa-svg" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></svg></button>
 
     <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin="anonymous"></script>
     <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin="anonymous"></script>

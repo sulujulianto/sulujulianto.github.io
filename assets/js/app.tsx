@@ -239,6 +239,44 @@ if (typeof globalThis !== 'undefined') {
         return typeof item.title === 'string' && item.title.trim() !== '';
     };
 
+    const ICON_GLYPHS = {
+        code: {
+            viewBox: '0 0 640 512',
+            path: 'M392.8 1.2c-17-4.9-34.7 5-39.6 22l-128 448c-4.9 17 5 34.7 22 39.6s34.7-5 39.6-22l128-448c4.9-17-5-34.7-22-39.6zm80.6 120.1c-12.5 12.5-12.5 32.8 0 45.3L562.7 256l-89.4 89.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l112-112c12.5-12.5 12.5-32.8 0-45.3l-112-112c-12.5-12.5-32.8-12.5-45.3 0zm-306.7 0c-12.5-12.5-32.8-12.5-45.3 0l-112 112c-12.5 12.5-12.5 32.8 0 45.3l112 112c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256l89.4-89.4c12.5-12.5 12.5-32.8 0-45.3z',
+        },
+        hammer: {
+            viewBox: '0 0 576 512',
+            path: 'M224 128l-64-64 64-64c25-25 65.5-25 90.5 0l80 80c12.5 12.5 12.5 32.8 0 45.3l-11.3 11.3 36.7 36.7L431.2 162c12.5-12.5 32.8-12.5 45.3 0l56.6 56.6c12.5 12.5 12.5 32.8 0 45.3l-90.5 90.5c-12.5 12.5-32.8 12.5-45.3 0l-56.6-56.6c-12.5-12.5-12.5-32.8 0-45.3l11.3-11.3-36.7-36.7L277.3 242l9.4 9.4c9.4 9.4 9.4 24.6 0 33.9l-208 208c-18.7 18.7-49.1 18.7-67.9 0s-18.7-49.1 0-67.9l208-208c9.4-9.4 24.6-9.4 33.9 0l9.4 9.4 38-38-36.7-36.7L224 128z',
+        },
+        arrowRight: {
+            viewBox: '0 0 448 512',
+            path: 'M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z',
+        },
+        chevronDown: {
+            viewBox: '0 0 512 512',
+            path: 'M233.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 338.7 86.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z',
+        },
+        github: {
+            viewBox: '0 0 496 512',
+            path: 'M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z',
+        },
+    } as const;
+
+    const FaIcon: React.FC<{ name: keyof typeof ICON_GLYPHS; className?: string }> = ({ name, className = '' }) => {
+        const glyph = ICON_GLYPHS[name];
+        return (
+            <svg
+                className={className ? `fa-svg ${className}` : 'fa-svg'}
+                viewBox={glyph.viewBox}
+                fill="currentColor"
+                aria-hidden="true"
+                focusable="false"
+            >
+                <path d={glyph.path} />
+            </svg>
+        );
+    };
+
     const normalizeProjectAssets = (item: ProjectItem): ProjectItem => ({
         ...item,
         imageUrl: resolveAssetUrl(item.imageUrl),
@@ -540,7 +578,7 @@ if (typeof globalThis !== 'undefined') {
                     />
                 ) : (
                     <div className="project-card__image-placeholder" role="img" aria-label={item.title}>
-                        <i className="fas fa-code" aria-hidden="true"></i>
+                        <FaIcon name="code" />
                         <span>{item.title}</span>
                     </div>
                 )}
@@ -549,12 +587,12 @@ if (typeof globalThis !== 'undefined') {
 
         const body = (
             <div className="p-5 flex flex-col flex-grow gap-2">
-                <div className="flex items-center text-xs uppercase tracking-wide text-blue-600 dark:text-blue-300 font-semibold mb-2">
+                <div className="flex items-center text-xs uppercase tracking-wide text-blue-700 dark:text-blue-300 font-semibold mb-2">
                     {item.category && (categoryLabels[item.category] || item.category)}
                 </div>
                 {item.status === 'in-development' && (
                     <span className="project-card__status">
-                        <i className="fas fa-hammer" aria-hidden="true"></i>
+                        <FaIcon name="hammer" />
                         {labels.inDevelopment}
                     </span>
                 )}
@@ -568,7 +606,7 @@ if (typeof globalThis !== 'undefined') {
                 )}
                 <span className="project-card__link">
                     {labels.readProject}
-                    <i className="fas fa-arrow-right" aria-hidden="true"></i>
+                    <FaIcon name="arrowRight" />
                 </span>
             </div>
         );
@@ -576,6 +614,7 @@ if (typeof globalThis !== 'undefined') {
         return (
             <a
                 href={href}
+                role="listitem"
                 className={className}
                 style={{ '--card-index': animationIndex } as React.CSSProperties}
             >
@@ -781,7 +820,7 @@ if (typeof globalThis !== 'undefined') {
                             className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-blue-600 text-white font-semibold shadow-lg hover:bg-blue-700"
                         >
                             {labels.viewAll}
-                            <i className="fas fa-arrow-right"></i>
+                            <FaIcon name="arrowRight" />
                         </a>
                     </div>
                 )}
@@ -1044,8 +1083,8 @@ if (typeof globalThis !== 'undefined') {
                             const detailUrl = (item.link && item.link !== '#') ? item.link : item.fullImageUrl || item.imageUrl;
                             const Wrapper: React.ElementType = detailUrl ? 'a' : 'div';
                             const wrapperProps = detailUrl
-                                ? { href: detailUrl, target: '_blank', rel: 'noopener noreferrer' }
-                                : { role: 'article' };
+                                ? { href: detailUrl, target: '_blank', rel: 'noopener noreferrer', role: 'listitem' }
+                                : { role: 'listitem' };
 
                             return (
                                 <Wrapper
@@ -1087,7 +1126,7 @@ if (typeof globalThis !== 'undefined') {
                             className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-blue-600 text-white font-semibold shadow-lg hover:bg-blue-700"
                         >
                             {labels.viewAll}
-                            <i className="fas fa-arrow-right"></i>
+                            <FaIcon name="arrowRight" />
                         </a>
                     </div>
                 )}
@@ -1283,10 +1322,10 @@ if (typeof globalThis !== 'undefined') {
                                                                 <span className="history-entry-location">{item.location}</span>
                                                             </span>
                                                             {hasDetails && (
-                                                                <i
-                                                                    className={`fas fa-chevron-down history-entry-chevron ${isOpen ? 'is-open' : ''}`}
-                                                                    aria-hidden="true"
-                                                                ></i>
+                                                                <FaIcon
+                                                                    name="chevronDown"
+                                                                    className={`history-entry-chevron ${isOpen ? 'is-open' : ''}`}
+                                                                />
                                                             )}
                                                         </span>
                                                     </button>
@@ -1304,7 +1343,7 @@ if (typeof globalThis !== 'undefined') {
                                                                 <div className="history-entry-links">
                                                                     {item.links.map((link) => (
                                                                         <a key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">
-                                                                            <i className="fab fa-github" aria-hidden="true"></i>
+                                                                            <FaIcon name="github" />
                                                                             <span>{link.label}</span>
                                                                         </a>
                                                                     ))}
@@ -1530,7 +1569,7 @@ if (typeof globalThis !== 'undefined') {
                                     onClick={() => toggleMobileGroup(group.id)}
                                 >
                                     <span>{heading}</span>
-                                    <i className="fas fa-chevron-down skill-card-chevron" aria-hidden="true"></i>
+                                    <FaIcon name="chevronDown" className="skill-card-chevron" />
                                 </button>
                             </h3>
                             <div

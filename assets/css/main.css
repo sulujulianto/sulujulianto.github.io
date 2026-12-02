@@ -2,6 +2,17 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer components {
+  .fa-svg {
+    display: inline-block;
+    height: 1em;
+    width: auto;
+    vertical-align: -0.125em;
+    fill: currentColor;
+    flex-shrink: 0;
+  }
+}
+
 :root {
   --card-index: 0;
 }
@@ -931,7 +942,8 @@ html.dark .skills-unavailable {
   text-align: center;
 }
 
-.project-card__image-placeholder i {
+.project-card__image-placeholder i,
+.project-card__image-placeholder svg {
   color: inherit;
   font-size: 1.5rem;
 }
@@ -953,12 +965,14 @@ html.dark .skills-unavailable {
   font-weight: 700;
 }
 
-.project-card__link i {
+.project-card__link i,
+.project-card__link svg {
   color: inherit;
   transition: transform 160ms ease;
 }
 
-.project-card:hover .project-card__link i {
+.project-card:hover .project-card__link i,
+.project-card:hover .project-card__link svg {
   transform: translateX(0.2rem);
 }
 
@@ -1152,7 +1166,8 @@ html.dark .project-detail-page input:checked + .slider::before {
   color: #0f172a;
 }
 
-.project-mobile-toggle i {
+.project-mobile-toggle i,
+.project-mobile-toggle svg {
   color: inherit;
   font-size: 1.25rem;
 }
@@ -1197,7 +1212,8 @@ html.dark .project-mobile-menu a:hover {
   box-shadow: 0 12px 28px rgba(15, 23, 42, 0.24);
 }
 
-.project-to-top i {
+.project-to-top i,
+.project-to-top svg {
   color: inherit;
 }
 
@@ -1254,7 +1270,8 @@ html.dark .project-article {
   font-weight: 700;
 }
 
-.project-article__breadcrumb i {
+.project-article__breadcrumb i,
+.project-article__breadcrumb svg {
   color: #94a3b8;
   font-size: 0.65rem;
 }
@@ -1574,6 +1591,7 @@ html.dark .project-article__callout p {
 }
 
 .project-action i,
+.project-action svg,
 .project-action span {
   color: inherit;
 }

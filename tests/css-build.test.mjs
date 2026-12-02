@@ -38,7 +38,7 @@ test('compiled CSS contains representative portfolio utilities', () => {
 });
 
 test('compiled CSS is not an accidental Tailwind v4 build', () => {
-    assert.ok(outputCss.includes('*, ::before, ::after'));
+    assert.ok(outputCss.includes('*, ::before, ::after') || outputCss.includes('*,:after,:before'));
     assert.ok(!outputCss.includes('tailwindcss v4'));
     assert.ok(!outputCss.includes('@layer properties'));
 });
