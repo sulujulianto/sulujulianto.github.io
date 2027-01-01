@@ -3,7 +3,7 @@
   "shared": {
     "brand": "Sulu Edward Julianto",
     "navigation": {
-      "home": "Home",
+      "home": "Beranda",
       "about": "Tentang",
       "history": "Riwayat",
       "skills": "Keahlian",
@@ -22,9 +22,9 @@
       "documentTitle": "Sulu Edward Julianto — Full-Stack Developer",
       "hero": {
         "name": "Sulu Edward Julianto",
-        "tagline": "Junior Full-Stack Developer: Laravel, React, Node.js, FastAPI, dan pengujian otomatis.",
+        "tagline": "Junior Full-Stack Developer yang membangun aplikasi web dengan Laravel, React, Node.js, dan FastAPI, disertai pengujian otomatis.",
         "downloadCv": "Unduh CV",
-        "hireMe": "Hire Me",
+        "hireMe": "Hubungi Saya",
         "profileImageAlt": "Foto Profil Sulu Edward"
       },
       "about": {
@@ -32,14 +32,14 @@
           "lead": "Tentang",
           "highlight": "Saya"
         },
-        "description": "Saya Junior Full-Stack Developer di Jakarta yang membangun aplikasi web dengan Laravel, React, Node.js, dan FastAPI. Sambil bekerja harian sejak Juli 2021 untuk membiayai keluarga, saya belajar mandiri dan menuntaskan lebih dari 800 jam pelatihan vokasi di BBPVP Bekasi serta PPKPI Jakarta dengan dua sertifikasi BNSP. Saya menulis kode yang bisa langsung dijalankan dan diuji tim, mulai dari 258 tes PHPUnit pada aplikasi Laravel hingga 324 tes otomatis serta pipeline CI pada proyek TypeScript. Seluruh kode sumber tersedia di GitHub. Saat ini saya siap bergabung sebagai junior developer untuk posisi on-site di Jakarta maupun remote."
+        "description": "Saya Junior Full-Stack Developer di Jakarta yang membangun aplikasi web, mulai dari antarmuka, API, hingga basis data. Dalam proyek, saya menerapkan pengujian otomatis agar kualitas kode lebih mudah dijaga saat aplikasi berkembang. Kemampuan ini bertumpu pada pendidikan Teknik Komputer dan Jaringan, lebih dari 800 jam pelatihan di PPKPI Jakarta dan BBPVP Bekasi, serta dua sertifikasi kompetensi BNSP. Saya mencari kesempatan sebagai junior developer, di Jakarta maupun remote, untuk berkontribusi dalam tim dan terus berkembang."
       },
       "history": {
         "heading": {
           "lead": "Riwayat",
           "highlight": "Saya"
         },
-        "introduction": "Pengalaman kerja, pendidikan, dan pelatihan yang membentuk cara saya menyelesaikan masalah dan membangun perangkat lunak."
+        "introduction": "Ringkasan pengalaman kerja, pelatihan, dan pendidikan saya."
       },
       "skills": {
         "heading": {
@@ -263,14 +263,14 @@
           "lead": "Portofolio",
           "highlight": "Proyek"
         },
-        "introduction": "Proyek pilihan yang menunjukkan cara saya merancang alur, mengambil keputusan teknis, dan membangun solusi dari antarmuka hingga backend."
+        "introduction": "Proyek pilihan yang menunjukkan cara saya memahami kebutuhan, mengambil keputusan, dan mewujudkan solusi."
       },
       "featuredCertificates": {
         "heading": {
           "highlight": "Sertifikasi",
           "tail": "& Penghargaan"
         },
-        "introduction": "Sertifikasi dan pelatihan terpilih yang memperkuat kompetensi saya dalam pengembangan web, pemrograman, data, dan praktik rekayasa perangkat lunak."
+        "introduction": "Sertifikasi, pelatihan, dan penghargaan pilihan yang mencerminkan proses belajar dan pengembangan kompetensi saya."
       },
       "contact": {
         "heading": {
@@ -279,7 +279,7 @@
         },
         "information": {
           "heading": "Informasi Kontak",
-          "introduction": "Saya selalu terbuka untuk mendiskusikan peluang profesional, kolaborasi proyek, atau sekadar bertukar pikiran mengenai teknologi. Silakan hubungi saya melalui salah satu saluran di bawah ini.",
+          "introduction": "Saya terbuka untuk mendiskusikan peluang kerja dan kolaborasi proyek. Silakan hubungi saya melalui salah satu saluran berikut.",
           "channels": {
             "email": {
               "label": "sulucodes@gmail.com",
@@ -335,7 +335,7 @@
         "lead": "Portofolio",
         "highlight": "Proyek"
       },
-      "introduction": "Kumpulan proyek yang menunjukkan penerapan full-stack development, backend API, pengelolaan data, pengujian, dan praktik keamanan pada kebutuhan yang beragam."
+      "introduction": "Kumpulan proyek yang pernah saya kerjakan. Gunakan filter untuk melihat proyek menurut kategori."
     },
     "certificates": {
       "documentTitle": "Sertifikasi & Penghargaan — Sulu Edward Julianto",
@@ -343,7 +343,7 @@
         "highlight": "Sertifikasi",
         "tail": "& Penghargaan"
       },
-      "introduction": "Kumpulan sertifikasi dan pelatihan terverifikasi yang memperkuat kompetensi saya dalam pengembangan web, pemrograman, data, dan teknologi pendukung."
+      "introduction": "Kumpulan sertifikasi, pelatihan, dan penghargaan yang saya peroleh. Gunakan filter untuk melihat menurut kategori."
     },
     "projectDetail": {
       "documentTitle": "Detail Proyek — Sulu Edward Julianto",

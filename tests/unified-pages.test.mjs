@@ -171,7 +171,10 @@ test('primary positioning is consistent in every locale without changing officia
     assert.match(catalogs.en.pages.home.hero.tagline, /Junior Full-Stack Developer/);
     assert.match(catalogs.ja.pages.home.hero.tagline, /ジュニアフルスタック開発者/);
     assert.match(catalogs.zh.pages.home.hero.tagline, /初级全栈开发者/);
-    assert.match(catalogs.id.pages.home.about.description, /258 tes PHPUnit.*324 tes otomatis/);
+    assert.match(
+        catalogs.id.pages.home.about.description,
+        /pengujian otomatis.*lebih dari 800 jam pelatihan.*dua sertifikasi kompetensi BNSP/,
+    );
     assert.match(catalogs.en.pages.home.about.description, /258 PHPUnit tests.*324 automated tests/);
     assert.match(catalogs.ja.pages.home.about.description, /258件のPHPUnitテスト.*324件の自動テスト/);
     assert.match(catalogs.zh.pages.home.about.description, /258 项 PHPUnit 测试.*324 项自动化测试/);

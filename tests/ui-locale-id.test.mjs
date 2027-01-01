@@ -61,7 +61,7 @@ test('selected values remain exact copies of Indonesian source text', () => {
 
     assert.equal(catalog.pages.home.documentTitle, 'Sulu Edward Julianto — Full-Stack Developer');
     assert.equal(catalog.pages.home.hero.downloadCv, 'Unduh CV');
-    assert.equal(catalog.pages.home.hero.hireMe, 'Hire Me');
+    assert.equal(catalog.pages.home.hero.hireMe, 'Hubungi Saya');
     assert.equal(catalog.pages.home.contact.form.submitting, 'Mengirim...');
     assert.equal(catalog.pages.home.contact.form.success.heading, 'Berhasil!');
     assert.equal(catalog.pages.home.contact.form.failure.heading, 'Gagal!');
