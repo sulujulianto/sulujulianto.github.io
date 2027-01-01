@@ -35,10 +35,16 @@ const published = [
     { slug: 'atlas-country-api', locale: 'en' },
 ];
 
+const idProjectRecords = readJson('assets/data/projects/projects-id.json').filter((record) => record.title);
+const enProjectRecords = readJson('assets/data/projects/projects-en.json').filter((record) => record.title);
+const jaProjectRecords = readJson('assets/data/projects/projects-ja.json').filter((record) => record.title);
+const zhProjectRecords = readJson('assets/data/projects/projects-zh.json').filter((record) => record.title);
 const projectRecords = [
-    ...readJson('assets/data/projects/projects-id.json'),
-    ...readJson('assets/data/projects/projects-en.json'),
-].filter((record) => record.title);
+    ...idProjectRecords,
+    ...enProjectRecords,
+    ...jaProjectRecords,
+    ...zhProjectRecords,
+];
 
 const allStrings = (value, output = []) => {
     if (typeof value === 'string') output.push(value);
@@ -48,13 +54,15 @@ const allStrings = (value, output = []) => {
 };
 
 test('published status is explicit for every displayable project', () => {
-    const uniquePublishedSlugs = [...new Set(
-        projectRecords.filter((record) => record.status === 'published').map((record) => record.slug),
-    )].sort();
-    assert.equal(readJson('assets/data/projects/projects-id.json').filter((record) => record.title).length, 6);
-    assert.equal(readJson('assets/data/projects/projects-en.json').filter((record) => record.title).length, 7);
+    assert.equal(projectRecords.length, 7);
+    assert.equal(idProjectRecords.length, 6);
+    assert.equal(enProjectRecords.length, 1);
+    assert.equal(jaProjectRecords.length, 0);
+    assert.equal(zhProjectRecords.length, 0);
+    const slugs = projectRecords.map((record) => record.slug);
+    assert.equal(new Set(slugs).size, slugs.length, 'project slugs must not repeat across locales');
     assert.deepEqual(
-        uniquePublishedSlugs,
+        projectRecords.filter((record) => record.status === 'published').map((record) => record.slug).sort(),
         published.map((item) => item.slug).sort(),
     );
     for (const record of projectRecords) {
