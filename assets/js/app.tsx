@@ -416,6 +416,31 @@ if (typeof globalThis !== 'undefined') {
         }).format(new Date(Date.UTC(year, month - 1, 1)));
     };
 
+    /** Format an ISO YYYY-MM-DD certificate date for display, falling back to the raw string. */
+    const formatCertificateDate = (value: string, locale: LocaleKey): string => {
+        const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
+        if (!match) return value;
+
+        const year = Number(match[1]);
+        const month = Number(match[2]);
+        const day = Number(match[3]);
+        const date = new Date(Date.UTC(year, month - 1, day));
+        if (
+            date.getUTCFullYear() !== year ||
+            date.getUTCMonth() !== month - 1 ||
+            date.getUTCDate() !== day
+        ) {
+            return value;
+        }
+
+        return new Intl.DateTimeFormat(localeCode[locale], {
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric',
+            timeZone: 'UTC',
+        }).format(date);
+    };
+
     const sortTimeline = (items: TimelineItem[]) => {
         const dateValue = (value: string) => parseDate(`${value.length === 4 ? `${value}-01` : value}-01`);
         return [...items].sort((a, b) => {
@@ -1100,12 +1125,14 @@ if (typeof globalThis !== 'undefined') {
                                         <div className="mt-4 text-sm text-gray-700 dark:text-gray-300 space-y-1">
                                             {item.tanggalTerbit && (
                                                 <p>
-                                                    <span className="font-semibold">{labels.issued}</span> {item.tanggalTerbit}
+                                                    <span className="font-semibold">{labels.issued}</span>{' '}
+                                                    {formatCertificateDate(item.tanggalTerbit, localeKey)}
                                                 </p>
                                             )}
                                             {item.tanggalKadaluarsa && (
                                                 <p>
-                                                    <span className="font-semibold">{labels.expires}</span> {item.tanggalKadaluarsa}
+                                                    <span className="font-semibold">{labels.expires}</span>{' '}
+                                                    {formatCertificateDate(item.tanggalKadaluarsa, localeKey)}
                                                 </p>
                                             )}
                                         </div>
