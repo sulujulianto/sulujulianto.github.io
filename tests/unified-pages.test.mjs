@@ -59,18 +59,21 @@ test('each root page has accessible custom desktop and mobile language dropdowns
     }
 });
 
-test('desktop language dropdowns keep full names while mobile dropdowns use compact labels', () => {
+test('language dropdown triggers use compact labels while desktop menus keep full names', () => {
     for (const [page, html] of Object.entries(rootPages)) {
         const desktop = html.match(/<div class="language-picker language-picker-desktop"[\s\S]*?<\/div>\s*<\/div>/)?.[0] || '';
         const mobile = html.match(/<div class="language-picker language-picker-mobile"[\s\S]*?<\/div>\s*<\/div>/)?.[0] || '';
 
-        assert.match(desktop, /data-language-current>Bahasa Indonesia<\/span>/, page);
+        assert.match(desktop, /data-language-current>ID<\/span>/, page);
+        assert.match(desktop, /data-language-option="id"[^>]*>[\s\S]*?<span>Bahasa Indonesia<\/span>/, page);
+        assert.match(desktop, /data-language-option="en"[^>]*>[\s\S]*?<span>English<\/span>/, page);
         assert.match(desktop, /data-language-option="ja"[^>]*>[\s\S]*?<span>日本語<\/span>/, page);
+        assert.match(desktop, /data-language-option="zh"[^>]*>[\s\S]*?<span>中文<\/span>/, page);
         assert.match(mobile, /data-language-current>ID<\/span>/, page);
         assert.match(mobile, /data-language-option="id"[^>]*>[\s\S]*?<span>ID<\/span>/, page);
         assert.match(mobile, /data-language-option="en"[^>]*>[\s\S]*?<span>EN<\/span>/, page);
         assert.match(mobile, /data-language-option="ja"[^>]*>[\s\S]*?<span>JP<\/span>/, page);
-        assert.match(mobile, /data-language-option="zh"[^>]*>[\s\S]*?<span>CH<\/span>/, page);
+        assert.match(mobile, /data-language-option="zh"[^>]*>[\s\S]*?<span>CN<\/span>/, page);
     }
 });
 
@@ -108,7 +111,7 @@ test('portfolio brand uses two compact lines on mobile and one line from tablet 
     for (const [page, html] of Object.entries(rootPages)) {
         assert.match(
             html,
-            /class="portfolio-brand" aria-label="Sulu Edward Julianto"><span>Sulu Edward<\/span><span>Julianto<\/span>/,
+            /class="portfolio-brand" aria-label="Sulu Julianto"><span>Sulu<\/span><span>Julianto<\/span>/,
             page,
         );
     }

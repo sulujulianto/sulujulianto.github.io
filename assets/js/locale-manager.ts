@@ -68,7 +68,7 @@
         id: 'ID',
         en: 'EN',
         ja: 'JP',
-        zh: 'CH',
+        zh: 'CN',
     };
 
     let currentLocale: Locale = DEFAULT_LOCALE;
@@ -281,9 +281,8 @@
         document.querySelectorAll<HTMLButtonElement>('[data-language-selector]').forEach((selector) => {
             const picker = selector.closest<HTMLElement>('[data-language-picker]');
             const currentLabel = selector.querySelector<HTMLElement>('[data-language-current]');
-            const compact = picker?.classList.contains('language-picker-mobile') ?? false;
             if (currentLabel) {
-                currentLabel.textContent = compact ? COMPACT_LANGUAGE_NAMES[locale] : LANGUAGE_NAMES[locale];
+                currentLabel.textContent = COMPACT_LANGUAGE_NAMES[locale];
             }
             selector.setAttribute('aria-label', `${LANGUAGE_LABELS[locale]}: ${LANGUAGE_NAMES[locale]}`);
 
