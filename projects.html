@@ -121,17 +121,18 @@
 
         /* --- Tema Gelap --- */
         html.dark body {
-            background-color: #0c1322;
-            background-image: linear-gradient(to bottom right, #0f172a, #1e293b);
-            color: #94a3b8;
+            background-color: #0b1120;
+            background-image: linear-gradient(to bottom right, #0b1120, #0f172a);
+            color: #cbd5e1;
         }
-        html.dark h1, html.dark h2, html.dark h3, html.dark h4, html.dark h5, html.dark h6, html.dark a { color: #eff6ff; }
-        html.dark p, html.dark li, html.dark span { color: #94a3b8; }
+        html.dark h1, html.dark h2, html.dark h3, html.dark h4, html.dark h5, html.dark h6 { color: #f1f5f9; }
+        html.dark a { color: #e2e8f0; }
+        html.dark p, html.dark li, html.dark span { color: #cbd5e1; }
 
         html.dark .section-highlight { color: #60a5fa; }
         html.dark .card {
-            background: rgba(30, 41, 59, 0.7);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: rgba(19, 28, 46, 0.92);
+            border: 1px solid rgba(148, 163, 184, 0.16);
             box-shadow: none;
         }
         html.dark .filter-btn-active {
@@ -141,16 +142,21 @@
         }
         html.dark .filter-btn {
             background-color: #1e293b;
-            border: 1px solid #374151;
-            color: #94a3b8;
+            border: 1px solid #334155;
+            color: #cbd5e1;
         }
         html.dark .filter-btn:hover {
-            background-color: #4b5563;
+            background-color: #334155;
         }
         html.dark #contact input, html.dark #contact textarea {
-            background-color: #374151 !important;
-            color: #eff6ff !important;
-            border: 1px solid #4b5563 !important;
+            background-color: #1e293b !important;
+            color: #f1f5f9 !important;
+            border: 1px solid #334155 !important;
+        }
+        html.dark #contact input::placeholder,
+        html.dark #contact textarea::placeholder {
+            color: #94a3b8 !important;
+            opacity: 1;
         }
         html.dark #contact .social-icon { color: #94a3b8 !important; }
 
@@ -159,26 +165,28 @@
             from { opacity: 0; transform: translateY(20px); }
             to { opacity: 1; transform: translateY(0); }
         }
-        .fade-in {
-            animation: fadeIn 0.8s ease-out forwards;
-        }
+        @media (prefers-reduced-motion: no-preference) {
+            .fade-in {
+                animation: fadeIn 0.8s ease-out forwards;
+            }
 
-        .card {
-            transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
-        }
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-        }
-        html.dark .card:hover {
-            box-shadow: 0 10px 15px -3px rgba(255, 255, 255, 0.05), 0 4px 6px -2px rgba(255, 255, 255, 0.02);
-        }
+            .card {
+                transition: transform 0.3s ease-out, box-shadow 0.3s ease-out;
+            }
+            .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            }
+            html.dark .card:hover {
+                box-shadow: 0 10px 15px -3px rgba(2, 6, 23, 0.4), 0 4px 6px -2px rgba(2, 6, 23, 0.25);
+            }
 
-        .skill-icon {
-            transition: transform 0.2s ease-out;
-        }
-        .skill-item:hover .skill-icon {
-            transform: scale(1.1);
+            .skill-icon {
+                transition: transform 0.2s ease-out;
+            }
+            .skill-item:hover .skill-icon {
+                transform: scale(1.1);
+            }
         }
 
         /* --- Gaya Navbar dan Footer --- */
@@ -190,6 +198,11 @@
             transition: background-color 0.5s, border-color 0.5s;
         }
 
+        html.dark header.header-footer-bg {
+            background-color: rgba(11, 17, 32, 0.84);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+        }
+
         .navbar-light-theme a, .navbar-light-theme button {
             color: #000000 !important;
         }
@@ -198,7 +211,7 @@
         }
 
         html.dark .navbar-light-theme a, html.dark .navbar-light-theme button {
-            color: #eff6ff !important;
+            color: #e2e8f0 !important;
         }
         html.dark .navbar-light-theme a:hover {
             color: #60a5fa !important;

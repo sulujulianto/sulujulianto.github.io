@@ -30,9 +30,9 @@
         }
 
         html.dark body {
-            background-color: #0c1322;
-            background-image: linear-gradient(to bottom right, #0f172a, #1e293b);
-            color: #e2e8f0;
+            background-color: #0b1120;
+            background-image: linear-gradient(to bottom right, #0b1120, #0f172a);
+            color: #cbd5e1;
         }
 
         .header-footer-bg {
@@ -41,12 +41,17 @@
             -webkit-backdrop-filter: blur(10px);
         }
 
+        html.dark header.header-footer-bg {
+            background-color: rgba(11, 17, 32, 0.84);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+        }
+
         .brand-link {
             color: #0f172a;
         }
 
         html.dark .brand-link {
-            color: #eff6ff;
+            color: #f1f5f9;
         }
 
         .theme-switch-wrapper {
@@ -137,9 +142,9 @@
         }
 
         html.dark .error-card {
-            border-color: rgb(148 163 184 / 0.2);
-            background-color: rgb(30 41 59 / 0.72);
-            box-shadow: 0 24px 60px rgb(0 0 0 / 0.32);
+            border-color: rgba(148, 163, 184, 0.16);
+            background-color: rgba(19, 28, 46, 0.92);
+            box-shadow: 0 24px 60px rgb(0 0 0 / 0.36);
         }
 
         .error-code {
@@ -155,14 +160,17 @@
         }
 
         html.dark .error-heading {
-            color: #eff6ff;
+            color: #f1f5f9;
         }
 
         .error-message {
             color: #334155;
         }
 
-        html.dark .error-message,
+        html.dark .error-message {
+            color: #cbd5e1;
+        }
+
         html.dark .footer-text {
             color: #94a3b8;
         }

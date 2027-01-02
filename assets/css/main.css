@@ -999,10 +999,39 @@ html.dark .project-card__link {
   transition: background-color 500ms ease, color 500ms ease, background-image 500ms ease;
 }
 
-html.dark .project-detail-page {
-  background-color: #0c1322;
-  background-image: linear-gradient(to bottom right, #0f172a, #1e293b);
+html.dark .project-card > div:first-child {
+  background-color: #0b1120;
+}
+
+html.dark .certificate-card-shell .mt-4 p,
+html.dark .certificate-card-shell .mt-4 span {
   color: #94a3b8;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card.project-card,
+  .card.certificate-card-shell {
+    transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+  }
+
+  .card.project-card:hover,
+  .card.certificate-card-shell:hover {
+    transform: translateY(-3px);
+    border-color: rgba(37, 99, 235, 0.32);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+  }
+
+  html.dark .card.project-card:hover,
+  html.dark .card.certificate-card-shell:hover {
+    border-color: rgba(148, 163, 184, 0.34);
+    box-shadow: 0 12px 24px rgba(2, 6, 23, 0.45);
+  }
+}
+
+html.dark .project-detail-page {
+  background-color: #0b1120;
+  background-image: linear-gradient(to bottom right, #0b1120, #0f172a);
+  color: #cbd5e1;
 }
 
 .project-detail-header {
@@ -1675,6 +1704,11 @@ html.dark .project-action--back {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .card.project-card,
+  .card.certificate-card-shell {
+    transition: none;
+  }
+
   .card-appear {
     opacity: 1;
     transform: none;
