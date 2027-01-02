@@ -147,8 +147,8 @@ test('project detail visual shell matches the portfolio without standalone chrom
     assert.match(css, /\.project-detail-page \.slider \.icon-sun-on-slider\s*\{[^}]*opacity: 1;/s);
     assert.match(css, /\.project-detail-page \.slider \.icon-moon-on-slider\s*\{[^}]*opacity: 0;/s);
     assert.match(css, /\.project-detail-page input:checked \+ \.slider \.icon-moon-on-slider\s*\{[^}]*opacity: 1;/s);
-    assert.match(css, /\.project-detail-header\s*\{[^}]*border: 0;[^}]*background: rgba\(165, 243, 252, 0\.9\);/s);
-    assert.match(css, /html\.dark \.project-detail-header\s*\{[^}]*background: rgba\(15, 23, 42, 0\.92\);/s);
+    assert.match(css, /\.project-detail-header\s*\{[^}]*border: 0;[^}]*background: transparent;/s);
+    assert.match(css, /html\.dark \.project-detail-header\s*\{[^}]*border: 0;[^}]*background: rgba\(11, 17, 32, 0\.84\);/s);
     assert.match(css, /\.project-detail-footer\s*\{[^}]*border: 0;[^}]*background: transparent;/s);
     assert.match(css, /\.project-article__hero figcaption,[\s\S]*?color: #1e293b;/);
     assert.match(css, /html\.dark \.project-article__hero figcaption,[\s\S]*?color: #cbd5e1;/);
