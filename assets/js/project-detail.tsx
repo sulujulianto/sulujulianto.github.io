@@ -302,6 +302,13 @@
                     <span aria-current="page">{article.title}</span>
                 </nav>
 
+                <div className="project-article__top-actions">
+                    <a href={projectsUrl} className="project-action project-action--back project-action--top">
+                        <FaIcon name="arrowLeft" />
+                        <span>{labels.backToProjects}</span>
+                    </a>
+                </div>
+
                 <header className="project-article__header">
                     <span className="project-article__category">{categoryLabel}</span>
                     <h1>{article.title}</h1>

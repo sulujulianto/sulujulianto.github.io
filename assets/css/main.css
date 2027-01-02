@@ -1037,7 +1037,7 @@ html.dark .project-detail-page {
 
 .project-detail-header {
   border: 0;
-  background: rgba(165, 243, 252, 0.9);
+  background: transparent;
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 }
@@ -1065,7 +1065,7 @@ html.dark .project-detail-page {
 
 html.dark .project-detail-header {
   border: 0;
-  background: rgba(15, 23, 42, 0.92);
+  background: rgba(11, 17, 32, 0.84);
 }
 
 html.dark .project-detail-footer {
@@ -1204,7 +1204,7 @@ html.dark .project-detail-page input:checked + .slider::before {
 
 .project-mobile-menu {
   border-top: 0;
-  background: rgba(255, 255, 255, 0.92);
+  background: transparent;
 }
 
 .project-mobile-menu a {
@@ -1222,7 +1222,7 @@ html.dark .project-mobile-toggle {
 }
 
 html.dark .project-mobile-menu {
-  background: rgba(15, 23, 42, 0.97);
+  background: transparent;
 }
 
 html.dark .project-mobile-menu a:hover {
@@ -1312,6 +1312,20 @@ html.dark .project-article__breadcrumb {
 
 html.dark .project-article__breadcrumb a {
   color: #93c5fd;
+}
+
+.project-article__top-actions {
+  display: flex;
+  justify-content: flex-start;
+  padding: 0.25rem 1.35rem 0;
+}
+
+.project-article__top-actions .project-action--top {
+  width: auto;
+  max-width: 100%;
+  min-height: 2.35rem;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.8rem;
 }
 
 .project-article__header {
@@ -1651,7 +1665,7 @@ html.dark .project-action--back {
     flex-direction: column;
   }
 
-  .project-action {
+  .project-article__actions .project-action {
     width: 100%;
   }
 }
