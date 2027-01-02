@@ -106,7 +106,7 @@ test('CV button text is constrained to one line with enough shared button width'
     assert.match(rootPages.home, /\.hero-btn \{[\s\S]*?width: 220px;/);
 });
 
-test('portfolio brand uses two compact lines on mobile and one line from tablet widths', () => {
+test('portfolio brand stays single-line across mobile and scales cleanly on tablet widths', () => {
     const stylesheet = read('assets/css/main.css');
     for (const [page, html] of Object.entries(rootPages)) {
         assert.match(
@@ -115,7 +115,10 @@ test('portfolio brand uses two compact lines on mobile and one line from tablet 
             page,
         );
     }
-    assert.match(stylesheet, /\.portfolio-brand \{[\s\S]*?flex-direction: column;[\s\S]*?font-size: 0\.72rem;/);
+    assert.match(
+        stylesheet,
+        /\.portfolio-brand \{[\s\S]*?flex-direction: row;[\s\S]*?font-size: 0\.92rem;[\s\S]*?white-space: nowrap;/,
+    );
     assert.match(
         stylesheet,
         /@media \(min-width: 768px\) \{[\s\S]*?\.portfolio-brand \{[\s\S]*?flex-direction: row;[\s\S]*?font-size: 1\.25rem;/,
